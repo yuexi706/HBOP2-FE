@@ -1,0 +1,3 @@
+results/** linguist-generated=true
+results/figures/*.eps -diff
+results/figures/*.svg -diff

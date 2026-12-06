@@ -1,0 +1,438 @@
+% HBOP2FE_Ver.pdf: replacements mapped to ORIGINAL section numbers.
+% These are independent replacement blocks, not a complete manuscript.
+% Requirements: amsmath, amssymb, booktabs, natbib, hyperref.
+% Citation keys are supplied in references.bib.
+% No \input statements or generated numerical macros are required.
+% Keep the original Sections 2.1--2.3, 2.5--2.6 and other unaffected content.
+
+% BEGIN ABSTRACT
+% LOCATION: Abstract, p. 1. Replace the whole abstract.
+\begin{abstract}
+Single-arm phase II trials often compare treatment activity with a fixed
+historical response benchmark. We formulate HBOP2-FE, an external-comparator
+version of Bayesian optimal phase II monitoring with futility and efficacy
+stopping. A prospectively discounted beta distribution represents comparator
+uncertainty, while current outcomes update the treatment response probability.
+Borrowing is fixed before enrollment through an effective-size cap and a
+source-quality discount. Boundaries are calibrated by exact binomial
+calculation conditional on a completed external control arm and verified by
+independent Monte Carlo simulation. With an external control of 60 responses
+among 200 patients and a maximum current-trial sample size of 60,
+compatible-setting power was 0.8661 for HBOP2-FE versus 0.8393 for fixed-null
+BOP2-FE; expected sample sizes under the alternative were 51.07 and 42.95,
+respectively. Target-null comparator rates of 0.35 and 0.40 increased
+HBOP2-FE false-positive probabilities to 0.3260 and 0.6340. A corrected
+KEYNOTE-042-inspired planning example illustrates sample-size options and
+integer decision boundaries. These results identify a power--patient-use
+trade-off, without establishing efficiency dominance or error control under
+comparator mismatch. Patient-level covariate adjustment is outside the
+evaluated scope.
+\end{abstract}
+\noindent\textbf{Keywords:} Bayesian monitoring; phase II trial; external
+control; power prior; efficacy stopping; historical benchmark.
+% END ABSTRACT
+
+% BEGIN KEY_POINTS
+% LOCATION: Key Points, p. 2. Replace the placeholder if retaining this part.
+\begin{itemize}
+ \item HBOP2-FE combines a prospectively discounted comparator distribution
+ with pretabulated futility and efficacy decisions.
+ \item Exact calibration quantifies the compatible-setting power--sample-size
+ trade-off and the consequences of comparator mismatch.
+ \item A borrowing cap alone does not guarantee protection against
+ false-positive inflation under historical-control incompatibility.
+\end{itemize}
+% END KEY_POINTS
+
+% BEGIN SECTION_1_ENDING
+% LOCATION: Section 1, p. 4. Replace the final paragraph beginning
+% "The contributions of this paper are as follows."
+Uncertainty in historical response benchmarks has long been recognized in
+Bayesian single-arm phase II design \citep{ThallSimon1994,MatanoSambucini2016}.
+In particular, \citet{Sambucini2021} incorporated an uncertain comparator into
+BOP2-type futility monitoring. Building on this literature and BOP2-FE
+\citep{Xu2026}, we specify an aggregate-data external-comparator design with
+prospectively capped borrowing, futility and efficacy stopping, and exact
+calibration conditional on a completed external control arm (ECA). We provide
+integer decision boundaries, independently verify the numerical calculations,
+and examine the power--sample-size trade-off and explicit ECA--target mismatch
+scenarios. Patient-level propensity-score estimation is not an implemented
+or validated contribution of the present study.
+% END SECTION_1_ENDING
+
+% BEGIN SECTION_2_4
+% LOCATION: Section 2.4, pp. 9--11. Replace the WHOLE subsection, including
+% original equations (12)--(14). Let subsequent equation numbers update.
+\subsection{Population alignment and scope of the external-control input}
+\label{sec:population-alignment}
+The comparator model assumes that the completed ECA is relevant to the target
+population, endpoint, comparator treatment, and assessment window. With
+patient-level external data and a suitable target-population reference sample,
+prespecified matching, weighting, or standardization may address measured
+baseline differences before calibration \citep{Wang2019}. For the fixed-rule
+design studied here, this reference sample and the analysis-ready ECA summary
+must be available before calibration. Updating the comparator using baseline
+data from subsequently enrolled patients defines a different adaptive
+procedure and requires separate evaluation.
+
+Population alignment is an application prerequisite when needed, not an
+implemented component of the present analysis. We use an unweighted aggregate
+ECA summary $(Y_{C,h},n_{C,h})$ and do not estimate propensity scores or
+propagate adjustment uncertainty. Weighted response totals and sums of weights
+cannot automatically be treated as ordinary binomial counts; their scale,
+effective information, and variance require an explicitly defined working
+likelihood and additional validation.
+
+The reported operating characteristics are therefore conditional on the
+specified ECA input. They do not establish validity under residual confounding
+or population nontransportability. A borrowing cap limits nominal external
+information but does not establish clinical exchangeability.
+% END SECTION_2_4
+
+% BEGIN SECTION_3_1_ENDING
+% LOCATION: Section 3.1, p. 14. Replace its final paragraph beginning
+% "Among candidate designs satisfying the type I error constraint..."
+Among candidates satisfying the unrounded type I error ceiling, select the
+design with maximum compatible-alternative power. Ties are resolved in order
+by lower null expected sample size, higher null early-futility probability,
+lower null early-efficacy probability, and increasing
+$(\lambda,\gamma,\eta)$. Ranking quantities are rounded to 12 decimal places
+only to suppress floating-point differences between mathematically identical
+policies; the feasibility constraint is not rounded. Optimality is restricted
+to the stated grid and boundary family. Each alternative borrowing
+configuration is recalibrated under the same planning null before its
+operating characteristics are compared. Boundaries are not retuned at each
+mismatch truth.
+% END SECTION_3_1_ENDING
+
+% BEGIN SECTION_3_2
+% LOCATION: Section 3.2, pp. 14--16. Replace the WHOLE algorithm subsection.
+\subsection{Algorithm}
+\textbf{Calibration and execution of the fixed-ECA HBOP2-FE design.}
+\begin{enumerate}
+ \item Specify the binary endpoint, comparator treatment, target population,
+ planning value $p_{C0}$, margin $\delta$, target improvement $\Delta_T$,
+ maximum sample size $N$, and analysis times.
+ \item Finalize the ECA source and its analysis-ready summary before
+ calibration. Any population adjustment must already be completed using a
+ separately justified procedure; the present implementation uses aggregate,
+ unweighted input.
+ \item Prespecify the cap and source-quality discount, calculate $w_C$ and
+ $ESS_C$, and construct the comparator distribution. These are fixed during
+ the trial.
+ \item Compute the monitoring probability for every possible response count
+ at each look. Verify monotonicity and translate each candidate probability
+ cutoff into integer response-count boundaries.
+ \item Evaluate the complete stopping rule under
+ $p_T=p_{C0}+\delta$ using exact binomial calculations. Exclude candidates
+ exceeding the type I error ceiling.
+ \item For feasible candidates, calculate power under
+ $p_T=p_{C0}+\delta+\Delta_T$, expected sample size, and early-stopping
+ probabilities.
+ \item Select the operating design by Section 3.1, retaining the full grid,
+ selected boundaries, numerical conventions, and software version.
+ \item Hold the ECA and selected boundaries fixed while evaluating
+ scientifically distinct mismatch scenarios. Target-population truth labels
+ the scenario; it does not enter the monitoring rule as observed data.
+ \item Verify selected calculations using independent Monte Carlo trials
+ and numerical cross-checks. Record seeds and simulation precision.
+ \item During trial conduct, apply the prespecified count boundaries. Do
+ not change the ECA, borrowing rule, preprocessing procedure, or monitoring
+ thresholds in response to treatment outcomes.
+\end{enumerate}
+% END SECTION_3_2
+
+% BEGIN SECTION_4
+% LOCATION: Section 4, pp. 16--23. Replace the WHOLE section, retaining the
+% original 4.1--4.5 numbering. Section 4.5 is now Results, not Planned Outputs.
+\section{Simulation Study}
+\label{sec:simulation}
+\subsection{Simulation Principle}
+We condition on a completed ECA, $(Y_{C,h},n_{C,h})=(60,200)$, with observed
+response rate $0.30$. The current trial has $N=60$ and analyses at
+$n_k\in\{20,40,60\}$. Independent $\operatorname{Beta}(0.5,0.5)$ baseline
+priors are assigned to treatment and comparator probabilities. Set
+$p_{C0}=0.30$, $\delta=0$, $\Delta_T=0.15$, and the one-sided error ceiling
+$\alpha^*=0.10$. The primary cap is 30 and $q_C=1$, giving $w_C=0.15$,
+$ESS_C=30$, and
+\[
+p_C\mid D_{C,h},w_C\sim\operatorname{Beta}(9.5,21.5).
+\]
+Only current treatment outcomes vary across repeated trials. This conditional
+evaluation does not assess variation across independently realized ECA datasets.
+
+\subsection{Methods for Comparison}
+Fixed-null BOP2-FE monitors
+$\Pr(p_T>p_{C0}+\delta\mid D_{T,k})$; HBOP2-FE monitors
+$\Pr(p_T>p_C+\delta\mid D_{T,k},D_{C,h},w_C)$.
+The treatment prior, $N$, analysis schedule, and error ceiling are shared.
+Methods are calibrated separately. Futility uses a strict lower cutoff,
+efficacy an inclusive upper cutoff, and the final analysis a single threshold.
+
+The six evaluated scenarios appear in Table~\ref{tab:primary-scenarios}.
+The ECA and selected boundaries remain fixed throughout. The target comparator
+truth $p_C^{\mathrm{tar}}$ defines the null or alternative, but no concurrent
+control observations are generated and this truth does not enter the rule.
+\begin{table}[htbp]
+\centering\small
+\caption{Baseline scenarios conditional on the same ECA, $(60,200)$.}
+\label{tab:primary-scenarios}
+\begin{tabular}{llcc}
+\toprule
+Scenario & Interpretation & $p_C^{\mathrm{tar}}$ & $p_T$\\
+\midrule
+S1 & Compatible null & 0.30 & 0.30\\
+S2 & Compatible alternative & 0.30 & 0.45\\
+S3 & Historical comparator lower: null & 0.35 & 0.35\\
+S4 & Historical comparator lower: null & 0.40 & 0.40\\
+S5 & Historical comparator higher: alternative & 0.25 & 0.40\\
+S6 & Historical comparator higher: alternative & 0.20 & 0.35\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Borrowing-Cap and Source-Quality Sensitivity}
+Caps $10,20,30,50$ are crossed with $q_C=0.50,0.75,1.00$. Each configuration
+is separately recalibrated under S1, then evaluated under S1--S6 without
+further retuning. For a fixed historical rate and baseline prior, equal
+$ESS_C=q_C\min(n_{C,h},\mathrm{cap})$ gives identical comparator distributions.
+Equal-ESS duplicates are not independent statistical evidence. Zero borrowing
+leaves the baseline comparator prior and does not recover a known fixed null.
+
+After recalibration, the 12 configurations select only two integer policies:
+effective sizes from 5 through 30 select one policy, and 37.5 and 50 select
+another. Different comparator distributions can therefore yield identical
+calibrated decisions. These results do not show uniform improvement in
+mismatch protection from reducing the borrowing cap.
+
+\subsection{Calibration and Simulation Algorithm}
+Calibration searches
+\[
+\begin{aligned}
+\lambda&\in\{0.50,0.51,\ldots,0.99\},\\
+\gamma&\in\{0.10,0.20,\ldots,1.00\},\\
+\eta&\in\{0.50,0.60,\ldots,3.00\}.
+\end{aligned}
+\]
+All $13{,}000$ candidates are evaluated by exact binomial calculations that
+include futility stopping, efficacy stopping, and final decisions.
+Feasibility and selection follow Section 3.1. Null and alternative treatment
+rates are 0.30 and 0.45. Exact evaluation propagates surviving probability
+mass between looks and absorbs stopped paths.
+
+An independent simulation generates patient Bernoulli outcomes and applies
+posterior-probability cutoffs directly, with $B=100{,}000$ trials per
+scenario--design combination and recorded seeds. The ECA is not resampled
+within these repetitions. Numerical checks compare matrix propagation with
+exhaustive increment paths, sampled calibration-grid rows with independent
+path enumeration, and posterior integration with the reversed integral. Monte Carlo standard
+errors and simultaneous diagnostic intervals are recorded.
+
+We report go probability, expected current-trial sample size $E(N)$,
+early-futility and early-efficacy probabilities, and final-go probability.
+Go probability is interpreted as type I error under S1, S3, and S4, and as
+power under S2, S5, and S6. ESS and comparator posterior mean displacement
+are fixed design diagnostics. Numerical agreement validates implementation,
+not clinical transportability.
+
+\subsection{Simulation Results}
+Selected parameters are $(\lambda,\gamma,\eta)=(0.77,0.80,3.00)$ for
+HBOP2-FE and $(0.87,0.50,2.60)$ for fixed-null BOP2-FE.
+Compatible-setting results appear in Table~\ref{tab:primary-results}.
+The 2.68 percentage-point power increase accompanies larger expected sample
+sizes. Alternative early-efficacy probabilities are 0.3212 and 0.5633,
+respectively; the power gain does not establish greater patient-use efficiency.
+\begin{table}[htbp]
+\centering\small
+\caption{Exact compatible-setting results for the baseline design.}
+\label{tab:primary-results}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Type I error & Power & $E(N)$, null & $E(N)$, alternative\\
+\midrule
+HBOP2-FE & 0.0994 & 0.8661 & 43.17 & 51.07\\
+Fixed-null BOP2-FE & 0.0957 & 0.8393 & 36.28 & 42.95\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Under target-null rates 0.35 and 0.40, HBOP2-FE false-positive probabilities
+are 0.3260 and 0.6340, versus 0.3094 and 0.6050 for fixed-null BOP2-FE.
+Neither design controls error at 0.10 under these mismatches. S3 and S6
+have the same $p_T$, as do S4 and S5, and thus give identical operating
+characteristics despite different scientific interpretations.
+
+A supplementary calculation uses the achieved fixed-null error,
+0.09568284, as an upper bound for both designs. HBOP2-FE then achieves
+error 0.09530653, power 0.84773610, and null/alternative expected sample
+sizes 38.61/47.49. Fixed-null BOP2-FE retains power 0.83926547 and expected
+sample sizes 36.28/42.95. The power difference is approximately 0.85
+percentage points. This is a common-ceiling comparison, not an exact
+equal-alpha comparison, because achieved errors are discrete.
+% END SECTION_4
+
+% BEGIN SECTION_5
+% LOCATION: Section 5, pp. 23--27. Replace the WHOLE section and both old
+% case-study tables. The original Section 5 had no numbered subsections;
+% the new subsection headings below are deliberately unnumbered.
+% BOTH the observed count and compatible planning null are changed:
+% Y=172 -> 174; pC0=0.27 -> exact 174/637. Do not mix old/new outputs.
+\section{Case Study}
+\label{sec:case-example}
+\subsection*{Comparator input and planning assumptions}
+In the 2019 KEYNOTE-042 report, 174 of 637 pembrolizumab-treated patients
+with PD-L1 tumor proportion score at least 1\% had an objective response
+\citep{Mok2019}. We use this published aggregate as an illustrative ECA:
+\[
+(Y_{C,h},n_{C,h})=(174,637),\qquad
+p_{C0}=174/637\approx0.2731554.
+\]
+Here the compatible planning null equals the exact observed rate, rather
+than rounded 0.27; this is a planning convention, not knowledge of the true
+target comparator rate. With $\delta=0$ and $\Delta_T=0.20$, the compatible
+alternative is $p_T=0.4731554$. The improvement is illustrative and has not
+been established as a minimum clinically important benefit for a specified
+investigational regimen.
+
+Independent $\operatorname{Beta}(0.5,0.5)$ baseline priors, cap 30, and
+$q_C=1$ give $w_C=30/637$, $ESS_C=30$, and
+\[
+p_C\mid D_{C,h},w_C\sim\operatorname{Beta}(8.69466,22.30534).
+\]
+The cap and quality discount are numerical assumptions, not validated
+clinical source-quality recommendations. No patient-level adjustment is used.
+
+\subsection*{Candidate designs and operating characteristics}
+We separately recalibrate HBOP2-FE and fixed-null BOP2-FE for $N=30,45,60$,
+each with analyses at $(N/3,2N/3,N)$, using the grid and selection criteria
+in Section~\ref{sec:simulation}. These are three candidate designs, not a
+search proving a globally minimum sample size.
+\begin{table}[htbp]
+\centering\small
+\caption{Recalibrated candidate designs for ECA 174/637.}
+\label{tab:case-candidates}
+\begin{tabular}{rlrrrr}
+\toprule
+$N$ & Method & Type I error & Power & $E(N)$, null & $E(N)$, alternative\\
+\midrule
+30 & HBOP2-FE & 0.0936 & 0.8336 & 22.29 & 23.08\\
+30 & Fixed-null BOP2-FE & 0.0936 & 0.8336 & 22.29 & 23.08\\
+45 & HBOP2-FE & 0.0939 & 0.9244 & 32.90 & 30.05\\
+45 & Fixed-null BOP2-FE & 0.0905 & 0.9119 & 29.26 & 29.49\\
+60 & HBOP2-FE & 0.0884 & 0.9632 & 43.39 & 33.91\\
+60 & Fixed-null BOP2-FE & 0.0989 & 0.9603 & 39.15 & 32.25\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+HBOP2-FE uses cap 30 and $q_C=1$ at every $N$. Achieved errors differ after
+separate calibration. Null and alternative treatment rates are 174/637 and
+174/637+0.20, respectively.
+\end{minipage}
+\end{table}
+
+At $N=30$, the methods select the same integer policy and have identical
+operating characteristics. At larger $N$, the small HBOP2-FE power gains
+accompany greater expected patient use. A final design choice requires
+clinically justified power, precision, and mismatch-risk requirements.
+
+For the $N=60$ HBOP2-FE illustration, the selected parameters are
+$(\lambda,\gamma,\eta)=(0.78,1.00,1.30)$, with alternative early-efficacy
+probability 0.8000. The recalculated count rule appears in
+Table~\ref{tab:case-decisions}.
+\begin{table}[htbp]
+\centering\small
+\caption{Decision boundaries for the corrected $N=60$ HBOP2-FE example.}
+\label{tab:case-decisions}
+\begin{tabular}{rrrrll}
+\toprule
+Look & $n_k$ & $C_F(n_k)$ & $C_E(n_k)$ & Futility/no-go & Efficacy/go\\
+\midrule
+1 & 20 & 0.260 & 0.947 & $x\le3$ & $x\ge10$\\
+2 & 40 & 0.520 & 0.870 & $x\le11$ & $x\ge17$\\
+3 & 60 & 0.780 & 0.780 & $x\le21$ & $x\ge22$\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+Counts are cumulative. Continue at interim looks if neither stopping
+condition is met. The final decision is binary. Probability cutoffs are
+rounded for display; count boundaries use full-precision calculations.
+\end{minipage}
+\end{table}
+
+\subsection*{Mismatch, validation, and interpretation}
+Holding the ECA and boundaries fixed, target comparator rates 0.05 and
+0.10 above the observed historical rate yield $N=60$ HBOP2-FE false-positive
+probabilities 0.2990 and 0.6046 when treatment and target comparator rates
+are equal. Thus the example does not establish mismatch error control.
+
+% BEGIN VALIDATION_COUNTS
+The independent implementation passed 235 deterministic numerical checks and
+1302 Monte Carlo metric comparisons from 186 scenario--design combinations,
+with 100,000 current trials per combination. Simultaneous diagnostic intervals
+were used. Numerical validation does not establish clinical transportability.
+% END VALIDATION_COUNTS
+
+Clinical use requires justification of target eligibility, treatment line,
+PD-L1 population, endpoint assessment and time window, missing-response
+rules, and comparator relevance. This is a planning illustration with no
+observed experimental cohort, no patient-level reanalysis of KEYNOTE-042,
+and no efficacy claim for a new combination.
+% END SECTION_5
+
+% BEGIN SECTION_6
+% LOCATION: Section 6, pp. 27--30. Replace Discussion INCLUDING the
+% unnumbered Limitations and Future work text, ending before Data Availability.
+\section{Discussion}
+HBOP2-FE combines a prospectively discounted external comparator with
+calibrated futility and efficacy monitoring. Its operating characteristics
+are conditional on a completed ECA and a specified planning benchmark.
+The main practical output is a pretabulated response-count rule that can
+be evaluated exactly before enrollment.
+
+The compatible-setting power gain accompanies larger expected sample sizes.
+Differences in achieved type I error and in feasible integer policies also
+affect comparisons. The results do not establish uniform efficiency
+dominance. Direct comparisons with additional uncertain-comparator methods
+and a wider range of design settings are needed for broader claims.
+
+Without a concurrent control, treatment--historical differences cannot
+separate treatment benefit from comparator drift. A wider comparator
+distribution and smaller borrowing cap do not by themselves guarantee
+error control across target comparator truths. The substantial mismatch
+inflation observed here requires explicit restriction of any error-control
+claim to the calibrated null. Range-based calibration is a possible extension
+when a clinically defensible comparator interval can be specified
+\citep{Irlmeier2026}; its power and sample-size costs require separate study.
+
+\subsection*{Limitations and further work}
+The aggregate model does not remove unmeasured confounding, endpoint
+differences, or calendar-time effects. The quality discount is not a validated
+source-scoring system. Patient-level propensity-score estimation and its
+uncertainty were not evaluated. Equal effective borrowing can yield identical
+comparator distributions, and distinct distributions can yield identical
+integer policies after recalibration. Optimality is limited to the specified
+grid and boundary family. Responses needed for a look are assumed observed;
+delayed assessments, enrollment overshoot, and calendar-time savings have not
+been assessed. The case study is a planning illustration rather than evidence
+about an investigational combination. Further comparative and sensitivity
+analyses should address these limitations before broader clinical use.
+% END SECTION_6
+
+% BEGIN DATA_AVAILABILITY
+% LOCATION: Data Availability Statement, p. 30. Replace this paragraph only.
+% Archive the final approved software revision before submission.
+\section*{Data and Code Availability}
+Code, configuration, numerical results and validation checks are contained in
+\url{https://github.com/yuexi706/HBOP2-FE}. This independent implementation
+runs without a second research repository. No original patient-level clinical
+data were used. The final submission should identify the archived software
+revision corresponding to the manuscript.
+% END DATA_AVAILABILITY
+
+% NOT MODIFIED: author affiliations, Funding, Conflict of Interest,
+% Disclaimer. These need factual confirmation from the authors.
+% NOT COMPLETED: new BOP2m-style comparisons, expanded baseline-rate/N/look
+% settings, and the symmetric mismatch matrix in extended_study_plan.tex.
+% They must not be described as completed analyses.

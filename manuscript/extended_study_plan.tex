@@ -1,0 +1,106 @@
+% DEVELOPMENT PROTOCOL ONLY: these analyses have not been completed.
+% Do NOT paste this file into Results or change future tense to past tense
+% until the analyses, diagnostics, and interpretation are complete.
+\section{Protocol for the additional numerical study}
+\label{sec:extension-protocol}
+\noindent\textbf{Status: planned analyses, not completed results.}
+This protocol defines the additional evidence needed to evaluate generality
+and to distinguish the contributions of comparator uncertainty and efficacy
+stopping. It supplements, rather than replaces, the completed baseline study.
+
+\subsection{A factorial comparison of design components}
+The primary extension will cross two comparator models with two monitoring
+structures: (i) fixed-null BOP2 with futility only, (ii) fixed-null BOP2-FE,
+(iii) uncertain-comparator BOP2-type monitoring with futility only, and
+(iv) HBOP2-FE. The uncertain-comparator futility-only method will use the
+same comparator distribution as HBOP2-FE, with futility cutoff
+$C_F(n)=\lambda(n/N)^\gamma$ and final go if $PP_K\ge\lambda$.
+It will be described as a harmonized BOP2m-style comparator inspired by
+\citet{Sambucini2021}, not as an unchanged reproduction of that paper.
+Strict futility and an inclusive final decision will be used consistently.
+
+This $2\times2$ comparison will distinguish the effect of adding comparator
+uncertainty from the effect of adding early efficacy stopping. A secondary
+comparison may use a Thall--Simon-style constant-cutoff rule with the same
+comparator distribution, prespecified final binary decision, and separately
+calibrated thresholds. Any adaptations from the original rule, including
+its final inconclusive outcome, must be stated explicitly.
+
+All comparisons will share the treatment prior, ECA input, analysis schedule,
+maximum sample size, planning null, target alternative, and type I error
+ceiling. Actual achieved errors, distinct feasible integer policies, and
+power--expected-sample-size frontiers will be reported. A common numerical
+ceiling does not guarantee identical achieved error rates. Original
+randomized-hybrid dynamic borrowing procedures will not be applied to
+treatment--historical differences as if these measured comparator conflict.
+
+\subsection{Targeted variation of design settings}
+The settings below are a blocked study rather than one full Cartesian
+product. Each ECA is fixed within its conditional evaluation.
+\begin{enumerate}
+ \item Retain the baseline $(Y_{C,h},n_{C,h})=(60,200)$, $N=60$,
+       analyses at $(20,40,60)$, $\delta=0$, and $\Delta_T=0.15$.
+ \item Add ECA inputs $(20,200)$ and $(100,200)$, with planning comparator
+       values $0.10$ and $0.50$, respectively. Initially retain $N=60$,
+       the baseline schedule, and effective borrowing 30.
+ \item At the baseline ECA rate, add $N=40$ and $N=80$, using integer
+       analysis times obtained by rounding $(N/3,2N/3,N)$ and documenting
+       the resulting schedule. Hold effective borrowing fixed initially
+       to distinguish sample-size sensitivity from borrowing changes.
+ \item At $N=60$, evaluate an earlier first look $(10,30,60)$.
+       Also evaluate six looks, at 10, 20, 30, 40, 50, and 60 patients.
+       The latter requires extending
+       and validating the current three-look calibration accelerator;
+       the general forward evaluator alone is insufficient.
+ \item At the baseline ECA, evaluate distinct effective contributions
+       $5,15,30,50$, and full use of the ECA. Configurations with equal
+       effective size and equal historical rate will not be counted as
+       independent designs.
+ \item Examine a nonzero margin $\delta=0.05$ and independent
+       $\operatorname{Beta}(1,1)$ baseline priors as separate sensitivity
+       blocks. When $\delta$ changes, calibration uses
+       $p_T=p_{C0}+\delta$ and $p_T=p_{C0}+\delta+\Delta_T$.
+\end{enumerate}
+The primary implementation supports a nonzero margin in its probability
+calculation, but all generated summaries and calibration-validation code
+must also use the margin-adjusted null and alternative.
+
+\subsection{Symmetric mismatch matrix}
+For a fixed observed historical rate $\widehat p_{C,h}$, define
+\[
+ b=p_C^{\mathrm{tar}}-\widehat p_{C,h},\qquad
+ d=p_T-(p_C^{\mathrm{tar}}+\delta).
+\]
+At the baseline setting, evaluate
+\[
+ b\in\{-0.10,-0.05,-0.025,0,0.025,0.05,0.10\},\qquad
+ d\in\{0,0.05,0.10,0.15,0.20\}.
+\]
+Only valid probability configurations will be retained. Boundaries calibrated
+at the planning null will remain fixed across this matrix. Results will
+include both directions of mismatch under the null and under positive
+treatment effects. Equal treatment rates imply equal operating
+characteristics for a fixed design and will be identified explicitly.
+
+For a separate robustness extension, a clinically justified comparator
+interval may be specified before calibration. Feasible designs would be
+required to satisfy the error ceiling over that interval. Monotonicity of
+the go event must be justified for the complete stopping rule; monotonicity
+of expected sample size must not be assumed when efficacy stopping is present.
+Loss of power and possible sample-size increases will be reported rather
+than hidden by retuning at each simulated truth. The interval must not be
+chosen retrospectively to exclude unfavorable results.
+
+\subsection{Precision, verification, and scope}
+Use exact operating characteristics wherever available and retain
+$B=100{,}000$ independent simulations per selected validation combination.
+Report seeds, Monte Carlo standard errors, and simultaneous diagnostic
+intervals. Increasing the replication count is not a substitute for adding
+scientifically distinct settings. Refine the boundary grid within the
+stated parameter family to assess discretization sensitivity.
+
+Patient-level propensity-score estimation, outcome delays, and enrollment
+overshoot are outside this extension unless separately specified. Any
+cross-history evaluation will be a separately labelled outer analysis of
+different completed ECA inputs; it will not silently replace the primary
+conditional-on-ECA estimand.

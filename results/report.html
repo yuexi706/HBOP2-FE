@@ -1,0 +1,124 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>HBOP2-FE independent study</title>
+<style>body{font:16px/1.65 Georgia,serif;color:#24313a;margin:36px auto;max-width:1100px;padding:0 24px}h1,h2,h3{font-family:Arial,sans-serif;color:#244b73}h2{border-top:1px solid #ccd4da;padding-top:20px;margin-top:36px}.scroll{overflow:auto}table{border-collapse:collapse;font:12px/1.5 Arial,sans-serif;width:100%}th,td{padding:8px;white-space:nowrap;text-align:right;border-bottom:1px solid #e4e9ec}th{background:#edf2f6}img{width:100%;height:auto}figure{margin:28px 0}figcaption{font:13px/1.6 Arial,sans-serif;color:#52616b}.notice{background:#edf2f6;padding:16px;border-left:4px solid #244b73}</style>
+<h1>HBOP2-FE: independent implementation</h1>
+<div class='notice'>Full validated run; version 0.3.0. R standard library only.</div>
+<h2>Model and scope</h2>
+<p>This is aggregate, fixed-ECA methodology. Priors are independent Beta(0.5,0.5); w=q*min(1,cap/n_h). The ECA informs the comparator only and is never resampled. Cap, q and case effect assumptions require clinical justification. Patient-level PS, new BOP2m/futility-only comparisons, expanded primary setting experiments, delayed outcomes and enrollment overshoot are not implemented research contributions. Numerical verification does not establish clinical transportability.</p>
+<h2>Primary analysis</h2>
+<p>Compatible primary error: 0.099412 vs 0.095683; power: 0.866070 vs 0.839265; alternative E(N): 51.07 vs 42.95 (HBOP2-FE vs fixed-null BOP2-FE). Greater power accompanies greater patient use; these results do not establish efficiency dominance.</p>
+<h3>Table 1. Primary operating characteristics</h3><div class='scroll'><table><thead><tr><th>scenario</th><th>method</th><th>target_comparator</th><th>treatment_rate</th><th>go</th><th>en</th><th>early_futility</th><th>early_efficacy</th></tr></thead><tbody><tr><td>S1</td><td>HBOP2-FE</td><td>0.3000</td><td>0.3000</td><td>0.0994</td><td>43.1666</td><td>0.5959</td><td>0.0070</td></tr>
+<tr><td>S2</td><td>HBOP2-FE</td><td>0.3000</td><td>0.4500</td><td>0.8661</td><td>51.0651</td><td>0.0486</td><td>0.3212</td></tr>
+<tr><td>S3</td><td>HBOP2-FE</td><td>0.3500</td><td>0.3500</td><td>0.3260</td><td>50.0189</td><td>0.3364</td><td>0.0385</td></tr>
+<tr><td>S4</td><td>HBOP2-FE</td><td>0.4000</td><td>0.4000</td><td>0.6340</td><td>52.9568</td><td>0.1461</td><td>0.1341</td></tr>
+<tr><td>S5</td><td>HBOP2-FE</td><td>0.2500</td><td>0.4000</td><td>0.6340</td><td>52.9568</td><td>0.1461</td><td>0.1341</td></tr>
+<tr><td>S6</td><td>HBOP2-FE</td><td>0.2000</td><td>0.3500</td><td>0.3260</td><td>50.0189</td><td>0.3364</td><td>0.0385</td></tr>
+<tr><td>S1</td><td>BOP2-FE</td><td>0.3000</td><td>0.3000</td><td>0.0957</td><td>36.2762</td><td>0.7311</td><td>0.0336</td></tr>
+<tr><td>S2</td><td>BOP2-FE</td><td>0.3000</td><td>0.4500</td><td>0.8393</td><td>42.9480</td><td>0.1032</td><td>0.5633</td></tr>
+<tr><td>S3</td><td>BOP2-FE</td><td>0.3500</td><td>0.3500</td><td>0.3094</td><td>42.5254</td><td>0.4819</td><td>0.1269</td></tr>
+<tr><td>S4</td><td>BOP2-FE</td><td>0.4000</td><td>0.4000</td><td>0.6050</td><td>45.0256</td><td>0.2516</td><td>0.3149</td></tr>
+<tr><td>S5</td><td>BOP2-FE</td><td>0.2500</td><td>0.4000</td><td>0.6050</td><td>45.0256</td><td>0.2516</td><td>0.3149</td></tr>
+<tr><td>S6</td><td>BOP2-FE</td><td>0.2000</td><td>0.3500</td><td>0.3094</td><td>42.5254</td><td>0.4819</td><td>0.1269</td></tr></tbody></table></div>
+<figure><img src='figures/figure_01_primary.svg'><figcaption>Figure 1. Primary exact curves conditional on the completed ECA 60/200. Panel a shows go probability; panel b shows E(N), counting current patients only. Guides mark the planning null and alternative. These are deterministic exact curves, so Monte Carlo error bars do not apply.</figcaption></figure>
+<p>At target nulls 0.35 and 0.40, primary HBOP2-FE go probabilities are 0.3260 and 0.6340. Fixed-null BOP2-FE also inflates. Calibration controls only the compatible null; it does not guarantee control under comparator drift.</p>
+<figure><img src='figures/figure_02_mismatch.svg'><figcaption>Figure 2. Target-comparator drift with unchanged ECA and boundaries. Panel A is the target null; panel B adds the planned gain. Cap alternatives are separately calibrated. Curves can overlap when integer policies coincide.</figcaption></figure>
+<h3>Table 3. Recalibrated borrowing sensitivity</h3><div class='scroll'><table><thead><tr><th>design</th><th>cap</th><th>quality</th><th>ess</th><th>type1</th><th>power</th><th>null_n</th><th>alternative_n</th></tr></thead><tbody><tr><td>sensitivity_01</td><td>10.0000</td><td>0.5000</td><td>5.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_02</td><td>20.0000</td><td>0.5000</td><td>10.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_03</td><td>30.0000</td><td>0.5000</td><td>15.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_04</td><td>50.0000</td><td>0.5000</td><td>25.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_05</td><td>10.0000</td><td>0.7500</td><td>7.5000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_06</td><td>20.0000</td><td>0.7500</td><td>15.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_07</td><td>30.0000</td><td>0.7500</td><td>22.5000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_08</td><td>50.0000</td><td>0.7500</td><td>37.5000</td><td>0.0964</td><td>0.8482</td><td>38.4860</td><td>45.8434</td></tr>
+<tr><td>sensitivity_09</td><td>10.0000</td><td>1.0000</td><td>10.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_10</td><td>20.0000</td><td>1.0000</td><td>20.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_11</td><td>30.0000</td><td>1.0000</td><td>30.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>sensitivity_12</td><td>50.0000</td><td>1.0000</td><td>50.0000</td><td>0.0964</td><td>0.8482</td><td>38.4860</td><td>45.8434</td></tr></tbody></table></div>
+<figure><img src='figures/figure_03_borrowing.svg'><figcaption>Figure 3. Primary cap/quality sensitivity across all six scenarios: panel a shows target-null error, b target-alternative power and c patient use. Equal effective external sizes are plotted once; lines connect the evaluated settings, not an assumed smooth relationship. Line and point styles identify scenarios in monochrome.</figcaption></figure>
+<h3>Table 2. Baseline calibration</h3><div class='scroll'><table><thead><tr><th>design</th><th>method</th><th>maximum_n</th><th>ceiling</th><th>lambda</th><th>gamma</th><th>eta</th><th>type1</th><th>power</th><th>null_n</th><th>alternative_n</th></tr></thead><tbody><tr><td>primary_hb</td><td>HBOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.7700</td><td>0.8000</td><td>3.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>primary_fixed</td><td>BOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.8700</td><td>0.5000</td><td>2.6000</td><td>0.0957</td><td>0.8393</td><td>36.2762</td><td>42.9480</td></tr>
+<tr><td>case_hb_optimized</td><td>HBOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.7800</td><td>1.0000</td><td>1.3000</td><td>0.0884</td><td>0.9632</td><td>43.3915</td><td>33.9064</td></tr>
+<tr><td>case_fixed</td><td>BOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.9100</td><td>0.9000</td><td>0.7000</td><td>0.0989</td><td>0.9603</td><td>39.1487</td><td>32.2478</td></tr></tbody></table></div>
+<figure><img src='figures/figure_04_calibration.svg'><figcaption>Figure 4. Primary full-grid attainable error/power pairs: a fixed-null BOP2-FE, b HBOP2-FE. Duplicate pairs are plotted once; all 13,000 candidates per method are saved. Diamonds mark selected policies; filled circles are feasible and open circles exceed the compatible-null ceiling. Both panels use the same axes.</figcaption></figure>
+<h2>Corrected case planning example</h2>
+<p>With ECA 174/637, planning null exactly 174/637 and gain 0.20, N=60 errors are 0.088433 and 0.098930, powers 0.963203 and 0.960262, and alternative E(N) 33.91 and 32.25. The historical count correction and exact-null convention are separate changes from the source draft.</p>
+<h3>Table 4. Current response-count boundaries</h3><div class='scroll'><table><thead><tr><th>design</th><th>enrolled</th><th>futility</th><th>efficacy</th><th>cutoff_f</th><th>cutoff_e</th></tr></thead><tbody><tr><td>primary_hb</td><td>20.0000</td><td>4.0000</td><td>13.0000</td><td>0.3197</td><td>0.9915</td></tr>
+<tr><td>primary_hb</td><td>40.0000</td><td>12.0000</td><td>20.0000</td><td>0.5567</td><td>0.9319</td></tr>
+<tr><td>primary_hb</td><td>60.0000</td><td>22.0000</td><td>23.0000</td><td>0.7700</td><td>0.7700</td></tr>
+<tr><td>primary_fixed</td><td>20.0000</td><td>5.0000</td><td>12.0000</td><td>0.5023</td><td>0.9925</td></tr>
+<tr><td>primary_fixed</td><td>40.0000</td><td>13.0000</td><td>18.0000</td><td>0.7104</td><td>0.9547</td></tr>
+<tr><td>primary_fixed</td><td>60.0000</td><td>22.0000</td><td>23.0000</td><td>0.8700</td><td>0.8700</td></tr>
+<tr><td>case_hb_optimized</td><td>20.0000</td><td>3.0000</td><td>10.0000</td><td>0.2600</td><td>0.9473</td></tr>
+<tr><td>case_hb_optimized</td><td>40.0000</td><td>11.0000</td><td>17.0000</td><td>0.5200</td><td>0.8701</td></tr>
+<tr><td>case_hb_optimized</td><td>60.0000</td><td>21.0000</td><td>22.0000</td><td>0.7800</td><td>0.7800</td></tr>
+<tr><td>case_fixed</td><td>20.0000</td><td>4.0000</td><td>10.0000</td><td>0.3386</td><td>0.9583</td></tr>
+<tr><td>case_fixed</td><td>40.0000</td><td>11.0000</td><td>16.0000</td><td>0.6318</td><td>0.9322</td></tr>
+<tr><td>case_fixed</td><td>60.0000</td><td>21.0000</td><td>22.0000</td><td>0.9100</td><td>0.9100</td></tr></tbody></table></div>
+<figure><img src='figures/figure_05_case_decisions.svg'><figcaption>Figure 5. N=60 corrected-case count rules: a fixed-null BOP2-FE, b HBOP2-FE. Hatched bars indicate futility/no-go; unhatched light bars indicate continuation; solid bars indicate efficacy/go. F is the largest futility count and E the smallest efficacy count. Apply only to ongoing trials.</figcaption></figure>
+<figure><img src='figures/figure_06_case_curves.svg'><figcaption>Figure 6. Corrected-case exact operating curves with ECA 174/637 and exact planning null 174/637: a go probability, b current E(N). The alternative adds 0.20. Methods are separately calibrated; no Monte Carlo error bars apply to these exact curves.</figcaption></figure>
+<h3>Table 5. Corrected case scenarios</h3><div class='scroll'><table><thead><tr><th>design</th><th>scenario</th><th>target_comparator</th><th>treatment_rate</th><th>go</th><th>en</th><th>early_futility</th><th>early_efficacy</th></tr></thead><tbody><tr><td>case_hb_optimized</td><td>K1</td><td>0.2732</td><td>0.2732</td><td>0.0884</td><td>43.3915</td><td>0.5986</td><td>0.0437</td></tr>
+<tr><td>case_hb_optimized</td><td>K2</td><td>0.2732</td><td>0.4732</td><td>0.9632</td><td>33.9064</td><td>0.0101</td><td>0.8000</td></tr>
+<tr><td>case_hb_optimized</td><td>K3</td><td>0.2732</td><td>0.3732</td><td>0.6046</td><td>46.3984</td><td>0.1379</td><td>0.3414</td></tr>
+<tr><td>case_hb_optimized</td><td>K4</td><td>0.2732</td><td>0.4232</td><td>0.8496</td><td>40.8735</td><td>0.0432</td><td>0.5869</td></tr>
+<tr><td>case_hb_optimized</td><td>K5</td><td>0.3232</td><td>0.3232</td><td>0.2990</td><td>47.4809</td><td>0.3303</td><td>0.1469</td></tr>
+<tr><td>case_hb_optimized</td><td>K6</td><td>0.3732</td><td>0.3732</td><td>0.6046</td><td>46.3984</td><td>0.1379</td><td>0.3414</td></tr>
+<tr><td>case_hb_optimized</td><td>K7</td><td>0.2232</td><td>0.2232</td><td>0.0138</td><td>36.5642</td><td>0.8406</td><td>0.0084</td></tr>
+<tr><td>case_hb_optimized</td><td>K8</td><td>0.1732</td><td>0.1732</td><td>0.0011</td><td>29.9259</td><td>0.9667</td><td>0.0009</td></tr>
+<tr><td>case_hb_optimized</td><td>K9</td><td>0.2232</td><td>0.4232</td><td>0.8496</td><td>40.8735</td><td>0.0432</td><td>0.5869</td></tr>
+<tr><td>case_hb_optimized</td><td>K10</td><td>0.3232</td><td>0.5232</td><td>0.9943</td><td>28.0348</td><td>0.0018</td><td>0.9285</td></tr>
+<tr><td>case_fixed</td><td>K1</td><td>0.2732</td><td>0.2732</td><td>0.0989</td><td>39.1487</td><td>0.6237</td><td>0.0671</td></tr>
+<tr><td>case_fixed</td><td>K2</td><td>0.2732</td><td>0.4732</td><td>0.9603</td><td>32.2478</td><td>0.0171</td><td>0.8675</td></tr>
+<tr><td>case_fixed</td><td>K3</td><td>0.2732</td><td>0.3732</td><td>0.6132</td><td>42.8458</td><td>0.1638</td><td>0.4397</td></tr>
+<tr><td>case_fixed</td><td>K4</td><td>0.2732</td><td>0.4232</td><td>0.8494</td><td>38.1000</td><td>0.0587</td><td>0.6867</td></tr>
+<tr><td>case_fixed</td><td>K5</td><td>0.3232</td><td>0.3232</td><td>0.3139</td><td>43.5659</td><td>0.3613</td><td>0.2091</td></tr>
+<tr><td>case_fixed</td><td>K6</td><td>0.3732</td><td>0.3732</td><td>0.6132</td><td>42.8458</td><td>0.1638</td><td>0.4397</td></tr>
+<tr><td>case_fixed</td><td>K7</td><td>0.2232</td><td>0.2232</td><td>0.0169</td><td>32.0013</td><td>0.8528</td><td>0.0129</td></tr>
+<tr><td>case_fixed</td><td>K8</td><td>0.1732</td><td>0.1732</td><td>0.0014</td><td>25.7025</td><td>0.9697</td><td>0.0013</td></tr>
+<tr><td>case_fixed</td><td>K9</td><td>0.2232</td><td>0.4232</td><td>0.8494</td><td>38.1000</td><td>0.0587</td><td>0.6867</td></tr>
+<tr><td>case_fixed</td><td>K10</td><td>0.3232</td><td>0.5232</td><td>0.9926</td><td>27.3238</td><td>0.0041</td><td>0.9591</td></tr>
+<tr><td>case_cap10</td><td>K1</td><td>0.2732</td><td>0.2732</td><td>0.0895</td><td>45.9704</td><td>0.4697</td><td>0.0437</td></tr>
+<tr><td>case_cap10</td><td>K2</td><td>0.2732</td><td>0.4732</td><td>0.9647</td><td>34.0026</td><td>0.0053</td><td>0.8000</td></tr>
+<tr><td>case_cap10</td><td>K3</td><td>0.2732</td><td>0.3732</td><td>0.6091</td><td>47.4887</td><td>0.0834</td><td>0.3414</td></tr>
+<tr><td>case_cap10</td><td>K4</td><td>0.2732</td><td>0.4232</td><td>0.8531</td><td>41.2637</td><td>0.0237</td><td>0.5869</td></tr>
+<tr><td>case_cap10</td><td>K5</td><td>0.3232</td><td>0.3232</td><td>0.3021</td><td>49.5549</td><td>0.2266</td><td>0.1469</td></tr>
+<tr><td>case_cap10</td><td>K6</td><td>0.3732</td><td>0.3732</td><td>0.6091</td><td>47.4887</td><td>0.0834</td><td>0.3414</td></tr>
+<tr><td>case_cap10</td><td>K7</td><td>0.2232</td><td>0.2232</td><td>0.0140</td><td>38.4850</td><td>0.7445</td><td>0.0084</td></tr>
+<tr><td>case_cap10</td><td>K8</td><td>0.1732</td><td>0.1732</td><td>0.0011</td><td>30.6457</td><td>0.9308</td><td>0.0009</td></tr>
+<tr><td>case_cap10</td><td>K9</td><td>0.2232</td><td>0.4232</td><td>0.8531</td><td>41.2637</td><td>0.0237</td><td>0.5869</td></tr>
+<tr><td>case_cap10</td><td>K10</td><td>0.3232</td><td>0.5232</td><td>0.9947</td><td>28.0509</td><td>0.0010</td><td>0.9285</td></tr>
+<tr><td>case_cap50</td><td>K1</td><td>0.2732</td><td>0.2732</td><td>0.0989</td><td>39.1487</td><td>0.6237</td><td>0.0671</td></tr>
+<tr><td>case_cap50</td><td>K2</td><td>0.2732</td><td>0.4732</td><td>0.9603</td><td>32.2478</td><td>0.0171</td><td>0.8675</td></tr>
+<tr><td>case_cap50</td><td>K3</td><td>0.2732</td><td>0.3732</td><td>0.6132</td><td>42.8458</td><td>0.1638</td><td>0.4397</td></tr>
+<tr><td>case_cap50</td><td>K4</td><td>0.2732</td><td>0.4232</td><td>0.8494</td><td>38.1000</td><td>0.0587</td><td>0.6867</td></tr>
+<tr><td>case_cap50</td><td>K5</td><td>0.3232</td><td>0.3232</td><td>0.3139</td><td>43.5659</td><td>0.3613</td><td>0.2091</td></tr>
+<tr><td>case_cap50</td><td>K6</td><td>0.3732</td><td>0.3732</td><td>0.6132</td><td>42.8458</td><td>0.1638</td><td>0.4397</td></tr>
+<tr><td>case_cap50</td><td>K7</td><td>0.2232</td><td>0.2232</td><td>0.0169</td><td>32.0013</td><td>0.8528</td><td>0.0129</td></tr>
+<tr><td>case_cap50</td><td>K8</td><td>0.1732</td><td>0.1732</td><td>0.0014</td><td>25.7025</td><td>0.9697</td><td>0.0013</td></tr>
+<tr><td>case_cap50</td><td>K9</td><td>0.2232</td><td>0.4232</td><td>0.8494</td><td>38.1000</td><td>0.0587</td><td>0.6867</td></tr>
+<tr><td>case_cap50</td><td>K10</td><td>0.3232</td><td>0.5232</td><td>0.9926</td><td>27.3238</td><td>0.0041</td><td>0.9591</td></tr>
+<tr><td>case_discounted</td><td>K1</td><td>0.2732</td><td>0.2732</td><td>0.0895</td><td>45.9704</td><td>0.4697</td><td>0.0437</td></tr>
+<tr><td>case_discounted</td><td>K2</td><td>0.2732</td><td>0.4732</td><td>0.9647</td><td>34.0026</td><td>0.0053</td><td>0.8000</td></tr>
+<tr><td>case_discounted</td><td>K3</td><td>0.2732</td><td>0.3732</td><td>0.6091</td><td>47.4887</td><td>0.0834</td><td>0.3414</td></tr>
+<tr><td>case_discounted</td><td>K4</td><td>0.2732</td><td>0.4232</td><td>0.8531</td><td>41.2637</td><td>0.0237</td><td>0.5869</td></tr>
+<tr><td>case_discounted</td><td>K5</td><td>0.3232</td><td>0.3232</td><td>0.3021</td><td>49.5549</td><td>0.2266</td><td>0.1469</td></tr>
+<tr><td>case_discounted</td><td>K6</td><td>0.3732</td><td>0.3732</td><td>0.6091</td><td>47.4887</td><td>0.0834</td><td>0.3414</td></tr>
+<tr><td>case_discounted</td><td>K7</td><td>0.2232</td><td>0.2232</td><td>0.0140</td><td>38.4850</td><td>0.7445</td><td>0.0084</td></tr>
+<tr><td>case_discounted</td><td>K8</td><td>0.1732</td><td>0.1732</td><td>0.0011</td><td>30.6457</td><td>0.9308</td><td>0.0009</td></tr>
+<tr><td>case_discounted</td><td>K9</td><td>0.2232</td><td>0.4232</td><td>0.8531</td><td>41.2637</td><td>0.0237</td><td>0.5869</td></tr>
+<tr><td>case_discounted</td><td>K10</td><td>0.3232</td><td>0.5232</td><td>0.9947</td><td>28.0509</td><td>0.0010</td><td>0.9285</td></tr></tbody></table></div>
+<h3>Table 6. Case sample-size candidates</h3><div class='scroll'><table><thead><tr><th>design</th><th>method</th><th>maximum_n</th><th>ceiling</th><th>lambda</th><th>gamma</th><th>eta</th><th>type1</th><th>power</th><th>null_n</th><th>alternative_n</th></tr></thead><tbody><tr><td>case_hb_n30</td><td>HBOP2-FE</td><td>30.0000</td><td>0.1000</td><td>0.7900</td><td>0.8000</td><td>1.9000</td><td>0.0936</td><td>0.8336</td><td>22.2902</td><td>23.0827</td></tr>
+<tr><td>case_fixed_n30</td><td>BOP2-FE</td><td>30.0000</td><td>0.1000</td><td>0.8800</td><td>1.0000</td><td>2.6000</td><td>0.0936</td><td>0.8336</td><td>22.2902</td><td>23.0827</td></tr>
+<tr><td>case_hb_n45</td><td>HBOP2-FE</td><td>45.0000</td><td>0.1000</td><td>0.7800</td><td>0.9000</td><td>1.5000</td><td>0.0939</td><td>0.9244</td><td>32.8976</td><td>30.0455</td></tr>
+<tr><td>case_fixed_n45</td><td>BOP2-FE</td><td>45.0000</td><td>0.1000</td><td>0.9000</td><td>0.9000</td><td>1.7000</td><td>0.0905</td><td>0.9119</td><td>29.2617</td><td>29.4875</td></tr>
+<tr><td>case_hb_optimized</td><td>HBOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.7800</td><td>1.0000</td><td>1.3000</td><td>0.0884</td><td>0.9632</td><td>43.3915</td><td>33.9064</td></tr>
+<tr><td>case_fixed</td><td>BOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.9100</td><td>0.9000</td><td>0.7000</td><td>0.0989</td><td>0.9603</td><td>39.1487</td><td>32.2478</td></tr></tbody></table></div>
+<figure><img src='figures/figure_09_case_sizes.svg'><figcaption>Figure 9. Corrected-case N=30/45/60 candidates: a exact power, b alternative E(N). HBOP2-FE holds cap 30 and q=1, including at N=30. The N=30 points coincide because the selected count policies are identical. Connecting segments guide the eye between three evaluated designs; intermediate sizes were not calibrated. Three candidates do not establish a globally minimum N or clinical recommendations.</figcaption></figure>
+<h2>Common ceiling</h2>
+<h3>Table 7. Common alpha-ceiling comparison</h3><div class='scroll'><table><thead><tr><th>design</th><th>method</th><th>maximum_n</th><th>ceiling</th><th>lambda</th><th>gamma</th><th>eta</th><th>type1</th><th>power</th><th>null_n</th><th>alternative_n</th></tr></thead><tbody><tr><td>primary_hb</td><td>HBOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.7700</td><td>0.8000</td><td>3.0000</td><td>0.0994</td><td>0.8661</td><td>43.1666</td><td>51.0651</td></tr>
+<tr><td>primary_fixed</td><td>BOP2-FE</td><td>60.0000</td><td>0.1000</td><td>0.8700</td><td>0.5000</td><td>2.6000</td><td>0.0957</td><td>0.8393</td><td>36.2762</td><td>42.9480</td></tr>
+<tr><td>primary_hb_common</td><td>HBOP2-FE</td><td>60.0000</td><td>0.0957</td><td>0.7400</td><td>0.6000</td><td>2.5000</td><td>0.0953</td><td>0.8477</td><td>38.6101</td><td>47.4870</td></tr>
+<tr><td>primary_fixed_common</td><td>BOP2-FE</td><td>60.0000</td><td>0.0957</td><td>0.8700</td><td>0.5000</td><td>2.6000</td><td>0.0957</td><td>0.8393</td><td>36.2762</td><td>42.9480</td></tr></tbody></table></div>
+<figure><img src='figures/figure_08_common_ceiling.svg'><figcaption>Figure 8. Nominal and tighter common ceilings: a achieved error versus power, b alternative E(N) versus power. Circles identify HBOP2-FE and squares fixed-null BOP2-FE. Filled points use 0.10; hollow points use the unrounded achieved primary fixed-null error. Coincident fixed-null points reflect the same policy. Attained alpha values remain unequal; these are conditional exact operating characteristics, not clinical efficacy estimates.</figcaption></figure>
+<h2>Numerical verification</h2>
+<p>25 design objects, 186 scenario-design combinations, B=100,000 current trials each, 235 deterministic checks, 49 fixed manuscript claims and 1302 Monte Carlo metric comparisons passed. Probability intervals are Bonferroni 99% family Clopper-Pearson intervals. Mean-N intervals use a normal approximation with exact N variance, so the overall family diagnostic is approximate.</p>
+<figure><img src='figures/figure_07_monte_carlo.svg'><figcaption>Figure 7. Patient-level Bernoulli simulation versus exact results: a go probability, b expected N. Dashed +/-3 guides are descriptive, not pass/fail thresholds. Formal checks use all seven metrics and simultaneous diagnostic intervals; see the validation CSV.</figcaption></figure>
+</html>
