@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the corresponding manuscript and this specific software revision."
+title: "HBOP2-FE: independent aggregate-data implementation"
+type: software
+version: 0.3.0
+date-released: 2026-12-06
+authors:
+  - family-names: Dai
+    given-names: Yuexi
+repository-code: "https://github.com/yuexi706/HBOP2-FE"
+license: MIT

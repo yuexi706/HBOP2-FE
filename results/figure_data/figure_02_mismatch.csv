@@ -1,0 +1,501 @@
+"design","method","estimand","ess","target_comparator","treatment_rate","go"
+"primary_fixed","BOP2-FE","Type I error",NA,0.2,0.2,0.00090556353953724
+"primary_fixed","BOP2-FE","Type I error",NA,0.205,0.205,0.00125998810120045
+"primary_fixed","BOP2-FE","Type I error",NA,0.21,0.21,0.00173203303075133
+"primary_fixed","BOP2-FE","Type I error",NA,0.215,0.215,0.00235304274490981
+"primary_fixed","BOP2-FE","Type I error",NA,0.22,0.22,0.00316031399612987
+"primary_fixed","BOP2-FE","Type I error",NA,0.225,0.225,0.00419758950295018
+"primary_fixed","BOP2-FE","Type I error",NA,0.23,0.23,0.00551543949138268
+"primary_fixed","BOP2-FE","Type I error",NA,0.235,0.235,0.00717149277349589
+"primary_fixed","BOP2-FE","Type I error",NA,0.24,0.24,0.00923047957374831
+"primary_fixed","BOP2-FE","Type I error",NA,0.245,0.245,0.0117640510650867
+"primary_fixed","BOP2-FE","Type I error",NA,0.25,0.25,0.0148503456113516
+"primary_fixed","BOP2-FE","Type I error",NA,0.255,0.255,0.0185732790079274
+"primary_fixed","BOP2-FE","Type I error",NA,0.26,0.26,0.0230215453976279
+"primary_fixed","BOP2-FE","Type I error",NA,0.265,0.265,0.0282873266930129
+"primary_fixed","BOP2-FE","Type I error",NA,0.27,0.27,0.0344647208005987
+"primary_fixed","BOP2-FE","Type I error",NA,0.275,0.275,0.0416479121405844
+"primary_fixed","BOP2-FE","Type I error",NA,0.28,0.28,0.0499291212254657
+"primary_fixed","BOP2-FE","Type I error",NA,0.285,0.285,0.0593963826922427
+"primary_fixed","BOP2-FE","Type I error",NA,0.29,0.29,0.0701312124615248
+"primary_fixed","BOP2-FE","Type I error",NA,0.295,0.295,0.082206233948972
+"primary_fixed","BOP2-FE","Type I error",NA,0.3,0.3,0.0956828398908918
+"primary_fixed","BOP2-FE","Type I error",NA,0.305,0.305,0.110608969900401
+"primary_fixed","BOP2-FE","Type I error",NA,0.31,0.31,0.127017084032406
+"primary_fixed","BOP2-FE","Type I error",NA,0.315,0.315,0.14492240927083
+"primary_fixed","BOP2-FE","Type I error",NA,0.32,0.32,0.164321529013956
+"primary_fixed","BOP2-FE","Type I error",NA,0.325,0.325,0.185191375564609
+"primary_fixed","BOP2-FE","Type I error",NA,0.33,0.33,0.207488672746194
+"primary_fixed","BOP2-FE","Type I error",NA,0.335,0.335,0.231149860629933
+"primary_fixed","BOP2-FE","Type I error",NA,0.34,0.34,0.256091517657511
+"primary_fixed","BOP2-FE","Type I error",NA,0.345,0.345,0.282211277941269
+"primary_fixed","BOP2-FE","Type I error",NA,0.35,0.35,0.309389224021356
+"primary_fixed","BOP2-FE","Type I error",NA,0.355,0.355,0.337489718648367
+"primary_fixed","BOP2-FE","Type I error",NA,0.36,0.36,0.366363623982021
+"primary_fixed","BOP2-FE","Type I error",NA,0.365,0.365,0.395850843603225
+"primary_fixed","BOP2-FE","Type I error",NA,0.37,0.37,0.425783112458209
+"primary_fixed","BOP2-FE","Type I error",NA,0.375,0.375,0.455986952673386
+"primary_fixed","BOP2-FE","Type I error",NA,0.38,0.38,0.486286709321678
+"primary_fixed","BOP2-FE","Type I error",NA,0.385,0.385,0.516507579743026
+"primary_fixed","BOP2-FE","Type I error",NA,0.39,0.39,0.546478552819787
+"primary_fixed","BOP2-FE","Type I error",NA,0.395,0.395,0.576035180429797
+"primary_fixed","BOP2-FE","Type I error",NA,0.4,0.4,0.605022111765811
+"primary_fixed","BOP2-FE","Type I error",NA,0.405,0.405,0.633295331837873
+"primary_fixed","BOP2-FE","Type I error",NA,0.41,0.41,0.660724057711437
+"primary_fixed","BOP2-FE","Type I error",NA,0.415,0.415,0.687192259285191
+"primary_fixed","BOP2-FE","Type I error",NA,0.42,0.42,0.712599785077172
+"primary_fixed","BOP2-FE","Type I error",NA,0.425,0.425,0.736863086986801
+"primary_fixed","BOP2-FE","Type I error",NA,0.43,0.43,0.759915550802997
+"primary_fixed","BOP2-FE","Type I error",NA,0.435,0.435,0.781707450874722
+"primary_fixed","BOP2-FE","Type I error",NA,0.44,0.44,0.802205557476962
+"primary_fixed","BOP2-FE","Type I error",NA,0.445,0.445,0.821392433716786
+"primary_fixed","BOP2-FE","Power",NA,0.205,0.355,0.337489718648367
+"primary_fixed","BOP2-FE","Power",NA,0.21,0.36,0.366363623982021
+"primary_fixed","BOP2-FE","Power",NA,0.215,0.365,0.395850843603225
+"primary_fixed","BOP2-FE","Power",NA,0.22,0.37,0.425783112458209
+"primary_fixed","BOP2-FE","Power",NA,0.225,0.375,0.455986952673386
+"primary_fixed","BOP2-FE","Power",NA,0.23,0.38,0.486286709321678
+"primary_fixed","BOP2-FE","Power",NA,0.235,0.385,0.516507579743026
+"primary_fixed","BOP2-FE","Power",NA,0.24,0.39,0.546478552819787
+"primary_fixed","BOP2-FE","Power",NA,0.245,0.395,0.576035180429797
+"primary_fixed","BOP2-FE","Power",NA,0.25,0.4,0.605022111765811
+"primary_fixed","BOP2-FE","Power",NA,0.255,0.405,0.633295331837873
+"primary_fixed","BOP2-FE","Power",NA,0.26,0.41,0.660724057711437
+"primary_fixed","BOP2-FE","Power",NA,0.265,0.415,0.687192259285191
+"primary_fixed","BOP2-FE","Power",NA,0.27,0.42,0.712599785077172
+"primary_fixed","BOP2-FE","Power",NA,0.275,0.425,0.736863086986801
+"primary_fixed","BOP2-FE","Power",NA,0.28,0.43,0.759915550802997
+"primary_fixed","BOP2-FE","Power",NA,0.285,0.435,0.781707450874722
+"primary_fixed","BOP2-FE","Power",NA,0.29,0.44,0.802205557476962
+"primary_fixed","BOP2-FE","Power",NA,0.295,0.445,0.821392433716786
+"primary_fixed","BOP2-FE","Power",NA,0.3,0.45,0.839265465157553
+"primary_fixed","BOP2-FE","Power",NA,0.305,0.455,0.855835669622328
+"primary_fixed","BOP2-FE","Power",NA,0.31,0.46,0.871126336892924
+"primary_fixed","BOP2-FE","Power",NA,0.315,0.465,0.885171548356475
+"primary_fixed","BOP2-FE","Power",NA,0.32,0.47,0.89801462524558
+"primary_fixed","BOP2-FE","Power",NA,0.325,0.475,0.909706551205105
+"primary_fixed","BOP2-FE","Power",NA,0.33,0.48,0.920304410771545
+"primary_fixed","BOP2-FE","Power",NA,0.335,0.485,0.929869880263832
+"primary_fixed","BOP2-FE","Power",NA,0.34,0.49,0.93846780185817
+"primary_fixed","BOP2-FE","Power",NA,0.345,0.495,0.946164865545433
+"primary_fixed","BOP2-FE","Power",NA,0.35,0.5,0.953028417518651
+"primary_fixed","BOP2-FE","Power",NA,0.355,0.505,0.959125407550183
+"primary_fixed","BOP2-FE","Power",NA,0.36,0.51,0.964521482295961
+"primary_fixed","BOP2-FE","Power",NA,0.365,0.515,0.969280226368076
+"primary_fixed","BOP2-FE","Power",NA,0.37,0.52,0.973462548564341
+"primary_fixed","BOP2-FE","Power",NA,0.375,0.525,0.977126206908541
+"primary_fixed","BOP2-FE","Power",NA,0.38,0.53,0.980325463172247
+"primary_fixed","BOP2-FE","Power",NA,0.385,0.535,0.983110855316967
+"primary_fixed","BOP2-FE","Power",NA,0.39,0.54,0.985529074781837
+"primary_fixed","BOP2-FE","Power",NA,0.395,0.545,0.987622934691079
+"primary_fixed","BOP2-FE","Power",NA,0.4,0.55,0.989431414792304
+"primary_fixed","BOP2-FE","Power",NA,0.405,0.555,0.990989769175305
+"primary_fixed","BOP2-FE","Power",NA,0.41,0.56,0.99232968346861
+"primary_fixed","BOP2-FE","Power",NA,0.415,0.565,0.993479469174355
+"primary_fixed","BOP2-FE","Power",NA,0.42,0.57,0.994464283990648
+"primary_fixed","BOP2-FE","Power",NA,0.425,0.575,0.99530636830109
+"primary_fixed","BOP2-FE","Power",NA,0.43,0.58,0.996025289409317
+"primary_fixed","BOP2-FE","Power",NA,0.435,0.585,0.996638186498817
+"primary_fixed","BOP2-FE","Power",NA,0.44,0.59,0.997160010653351
+"primary_fixed","BOP2-FE","Power",NA,0.445,0.595,0.997603755541032
+"primary_fixed","BOP2-FE","Power",NA,0.45,0.6,0.997980675516977
+"primary_hb","HBOP2-FE","Type I error",30,0.2,0.2,0.000773004429479073
+"primary_hb","HBOP2-FE","Type I error",30,0.205,0.205,0.00109982037139153
+"primary_hb","HBOP2-FE","Type I error",30,0.21,0.21,0.00154236126597203
+"primary_hb","HBOP2-FE","Type I error",30,0.215,0.215,0.00213324016581736
+"primary_hb","HBOP2-FE","Type I error",30,0.22,0.22,0.00291159627591378
+"primary_hb","HBOP2-FE","Type I error",30,0.225,0.225,0.00392368115575674
+"primary_hb","HBOP2-FE","Type I error",30,0.23,0.23,0.00522332244896592
+"primary_hb","HBOP2-FE","Type I error",30,0.235,0.235,0.00687221989488025
+"primary_hb","HBOP2-FE","Type I error",30,0.24,0.24,0.00894002874205701
+"primary_hb","HBOP2-FE","Type I error",30,0.245,0.245,0.0115041886492258
+"primary_hb","HBOP2-FE","Type I error",30,0.25,0.25,0.0146494618833215
+"primary_hb","HBOP2-FE","Type I error",30,0.255,0.255,0.0184671530958599
+"primary_hb","HBOP2-FE","Type I error",30,0.26,0.26,0.0230539939837089
+"primary_hb","HBOP2-FE","Type I error",30,0.265,0.265,0.0285106893389829
+"primary_hb","HBOP2-FE","Type I error",30,0.27,0.27,0.0349401358137606
+"primary_hb","HBOP2-FE","Type I error",30,0.275,0.275,0.0424453404707779
+"primary_hb","HBOP2-FE","Type I error",30,0.28,0.28,0.0511270820551595
+"primary_hb","HBOP2-FE","Type I error",30,0.285,0.285,0.0610813730379758
+"primary_hb","HBOP2-FE","Type I error",30,0.29,0.29,0.0723967939764703
+"primary_hb","HBOP2-FE","Type I error",30,0.295,0.295,0.0851517827838675
+"primary_hb","HBOP2-FE","Type I error",30,0.3,0.3,0.0994119693830435
+"primary_hb","HBOP2-FE","Type I error",30,0.305,0.305,0.115227650364414
+"primary_hb","HBOP2-FE","Type I error",30,0.31,0.31,0.13263149830217
+"primary_hb","HBOP2-FE","Type I error",30,0.315,0.315,0.151636596146308
+"primary_hb","HBOP2-FE","Type I error",30,0.32,0.32,0.172234878674725
+"primary_hb","HBOP2-FE","Type I error",30,0.325,0.325,0.194396050664728
+"primary_hb","HBOP2-FE","Type I error",30,0.33,0.33,0.21806703574556
+"primary_hb","HBOP2-FE","Type I error",30,0.335,0.335,0.243171991527009
+"primary_hb","HBOP2-FE","Type I error",30,0.34,0.34,0.269612906411678
+"primary_hb","HBOP2-FE","Type I error",30,0.345,0.345,0.297270772432856
+"primary_hb","HBOP2-FE","Type I error",30,0.35,0.35,0.326007307499651
+"primary_hb","HBOP2-FE","Type I error",30,0.355,0.355,0.355667180545064
+"primary_hb","HBOP2-FE","Type I error",30,0.36,0.36,0.386080675161967
+"primary_hb","HBOP2-FE","Type I error",30,0.365,0.365,0.417066712162097
+"primary_hb","HBOP2-FE","Type I error",30,0.37,0.37,0.448436139734832
+"primary_hb","HBOP2-FE","Type I error",30,0.375,0.375,0.479995191962597
+"primary_hb","HBOP2-FE","Type I error",30,0.38,0.38,0.511549012613876
+"primary_hb","HBOP2-FE","Type I error",30,0.385,0.385,0.54290514142278
+"primary_hb","HBOP2-FE","Type I error",30,0.39,0.39,0.57387686431591
+"primary_hb","HBOP2-FE","Type I error",30,0.395,0.395,0.6042863369217
+"primary_hb","HBOP2-FE","Type I error",30,0.4,0.4,0.633967401697882
+"primary_hb","HBOP2-FE","Type I error",30,0.405,0.405,0.662768032521767
+"primary_hb","HBOP2-FE","Type I error",30,0.41,0.41,0.690552355905404
+"primary_hb","HBOP2-FE","Type I error",30,0.415,0.415,0.717202214380673
+"primary_hb","HBOP2-FE","Type I error",30,0.42,0.42,0.742618254302783
+"primary_hb","HBOP2-FE","Type I error",30,0.425,0.425,0.766720536634571
+"primary_hb","HBOP2-FE","Type I error",30,0.43,0.43,0.78944868455514
+"primary_hb","HBOP2-FE","Type I error",30,0.435,0.435,0.810761595436374
+"primary_hb","HBOP2-FE","Type I error",30,0.44,0.44,0.830636756413888
+"primary_hb","HBOP2-FE","Type I error",30,0.445,0.445,0.84906921213485
+"primary_hb","HBOP2-FE","Power",30,0.205,0.355,0.355667180545064
+"primary_hb","HBOP2-FE","Power",30,0.21,0.36,0.386080675161967
+"primary_hb","HBOP2-FE","Power",30,0.215,0.365,0.417066712162097
+"primary_hb","HBOP2-FE","Power",30,0.22,0.37,0.448436139734832
+"primary_hb","HBOP2-FE","Power",30,0.225,0.375,0.479995191962597
+"primary_hb","HBOP2-FE","Power",30,0.23,0.38,0.511549012613876
+"primary_hb","HBOP2-FE","Power",30,0.235,0.385,0.54290514142278
+"primary_hb","HBOP2-FE","Power",30,0.24,0.39,0.57387686431591
+"primary_hb","HBOP2-FE","Power",30,0.245,0.395,0.6042863369217
+"primary_hb","HBOP2-FE","Power",30,0.25,0.4,0.633967401697882
+"primary_hb","HBOP2-FE","Power",30,0.255,0.405,0.662768032521767
+"primary_hb","HBOP2-FE","Power",30,0.26,0.41,0.690552355905404
+"primary_hb","HBOP2-FE","Power",30,0.265,0.415,0.717202214380673
+"primary_hb","HBOP2-FE","Power",30,0.27,0.42,0.742618254302783
+"primary_hb","HBOP2-FE","Power",30,0.275,0.425,0.766720536634571
+"primary_hb","HBOP2-FE","Power",30,0.28,0.43,0.78944868455514
+"primary_hb","HBOP2-FE","Power",30,0.285,0.435,0.810761595436374
+"primary_hb","HBOP2-FE","Power",30,0.29,0.44,0.830636756413888
+"primary_hb","HBOP2-FE","Power",30,0.295,0.445,0.84906921213485
+"primary_hb","HBOP2-FE","Power",30,0.3,0.45,0.866070240112952
+"primary_hb","HBOP2-FE","Power",30,0.305,0.455,0.881665793406336
+"primary_hb","HBOP2-FE","Power",30,0.31,0.46,0.895894772120611
+"primary_hb","HBOP2-FE","Power",30,0.315,0.465,0.908807184692647
+"primary_hb","HBOP2-FE","Power",30,0.32,0.47,0.920462257282951
+"primary_hb","HBOP2-FE","Power",30,0.325,0.475,0.930926545210851
+"primary_hb","HBOP2-FE","Power",30,0.33,0.48,0.940272094566117
+"primary_hb","HBOP2-FE","Power",30,0.335,0.485,0.948574695302542
+"primary_hb","HBOP2-FE","Power",30,0.34,0.49,0.955912259644537
+"primary_hb","HBOP2-FE","Power",30,0.345,0.495,0.962363351880951
+"primary_hb","HBOP2-FE","Power",30,0.35,0.5,0.968005887913518
+"primary_hb","HBOP2-FE","Power",30,0.355,0.505,0.972916015560074
+"primary_hb","HBOP2-FE","Power",30,0.36,0.51,0.977167179823084
+"primary_hb","HBOP2-FE","Power",30,0.365,0.515,0.980829371304961
+"primary_hb","HBOP2-FE","Power",30,0.37,0.52,0.983968550809551
+"primary_hb","HBOP2-FE","Power",30,0.375,0.525,0.986646238985711
+"primary_hb","HBOP2-FE","Power",30,0.38,0.53,0.98891925666573
+"primary_hb","HBOP2-FE","Power",30,0.385,0.535,0.990839599305916
+"primary_hb","HBOP2-FE","Power",30,0.39,0.54,0.992454427589732
+"primary_hb","HBOP2-FE","Power",30,0.395,0.545,0.993806155717966
+"primary_hb","HBOP2-FE","Power",30,0.4,0.55,0.994932619077827
+"primary_hb","HBOP2-FE","Power",30,0.405,0.555,0.995867303733645
+"primary_hb","HBOP2-FE","Power",30,0.41,0.56,0.996639621391595
+"primary_hb","HBOP2-FE","Power",30,0.415,0.565,0.997275215036688
+"primary_hb","HBOP2-FE","Power",30,0.42,0.57,0.997796282206072
+"primary_hb","HBOP2-FE","Power",30,0.425,0.575,0.998221904743774
+"primary_hb","HBOP2-FE","Power",30,0.43,0.58,0.998568375787057
+"primary_hb","HBOP2-FE","Power",30,0.435,0.585,0.99884951658811
+"primary_hb","HBOP2-FE","Power",30,0.44,0.59,0.999076977517231
+"primary_hb","HBOP2-FE","Power",30,0.445,0.595,0.999260519181304
+"primary_hb","HBOP2-FE","Power",30,0.45,0.6,0.999408270995384
+"sensitivity_09","HBOP2-FE","Type I error",10,0.2,0.2,0.000773004429479073
+"sensitivity_09","HBOP2-FE","Type I error",10,0.205,0.205,0.00109982037139153
+"sensitivity_09","HBOP2-FE","Type I error",10,0.21,0.21,0.00154236126597203
+"sensitivity_09","HBOP2-FE","Type I error",10,0.215,0.215,0.00213324016581736
+"sensitivity_09","HBOP2-FE","Type I error",10,0.22,0.22,0.00291159627591378
+"sensitivity_09","HBOP2-FE","Type I error",10,0.225,0.225,0.00392368115575674
+"sensitivity_09","HBOP2-FE","Type I error",10,0.23,0.23,0.00522332244896592
+"sensitivity_09","HBOP2-FE","Type I error",10,0.235,0.235,0.00687221989488025
+"sensitivity_09","HBOP2-FE","Type I error",10,0.24,0.24,0.00894002874205701
+"sensitivity_09","HBOP2-FE","Type I error",10,0.245,0.245,0.0115041886492258
+"sensitivity_09","HBOP2-FE","Type I error",10,0.25,0.25,0.0146494618833215
+"sensitivity_09","HBOP2-FE","Type I error",10,0.255,0.255,0.0184671530958599
+"sensitivity_09","HBOP2-FE","Type I error",10,0.26,0.26,0.0230539939837089
+"sensitivity_09","HBOP2-FE","Type I error",10,0.265,0.265,0.0285106893389829
+"sensitivity_09","HBOP2-FE","Type I error",10,0.27,0.27,0.0349401358137606
+"sensitivity_09","HBOP2-FE","Type I error",10,0.275,0.275,0.0424453404707779
+"sensitivity_09","HBOP2-FE","Type I error",10,0.28,0.28,0.0511270820551595
+"sensitivity_09","HBOP2-FE","Type I error",10,0.285,0.285,0.0610813730379758
+"sensitivity_09","HBOP2-FE","Type I error",10,0.29,0.29,0.0723967939764703
+"sensitivity_09","HBOP2-FE","Type I error",10,0.295,0.295,0.0851517827838675
+"sensitivity_09","HBOP2-FE","Type I error",10,0.3,0.3,0.0994119693830435
+"sensitivity_09","HBOP2-FE","Type I error",10,0.305,0.305,0.115227650364414
+"sensitivity_09","HBOP2-FE","Type I error",10,0.31,0.31,0.13263149830217
+"sensitivity_09","HBOP2-FE","Type I error",10,0.315,0.315,0.151636596146308
+"sensitivity_09","HBOP2-FE","Type I error",10,0.32,0.32,0.172234878674725
+"sensitivity_09","HBOP2-FE","Type I error",10,0.325,0.325,0.194396050664728
+"sensitivity_09","HBOP2-FE","Type I error",10,0.33,0.33,0.21806703574556
+"sensitivity_09","HBOP2-FE","Type I error",10,0.335,0.335,0.243171991527009
+"sensitivity_09","HBOP2-FE","Type I error",10,0.34,0.34,0.269612906411678
+"sensitivity_09","HBOP2-FE","Type I error",10,0.345,0.345,0.297270772432856
+"sensitivity_09","HBOP2-FE","Type I error",10,0.35,0.35,0.326007307499651
+"sensitivity_09","HBOP2-FE","Type I error",10,0.355,0.355,0.355667180545064
+"sensitivity_09","HBOP2-FE","Type I error",10,0.36,0.36,0.386080675161967
+"sensitivity_09","HBOP2-FE","Type I error",10,0.365,0.365,0.417066712162097
+"sensitivity_09","HBOP2-FE","Type I error",10,0.37,0.37,0.448436139734832
+"sensitivity_09","HBOP2-FE","Type I error",10,0.375,0.375,0.479995191962597
+"sensitivity_09","HBOP2-FE","Type I error",10,0.38,0.38,0.511549012613876
+"sensitivity_09","HBOP2-FE","Type I error",10,0.385,0.385,0.54290514142278
+"sensitivity_09","HBOP2-FE","Type I error",10,0.39,0.39,0.57387686431591
+"sensitivity_09","HBOP2-FE","Type I error",10,0.395,0.395,0.6042863369217
+"sensitivity_09","HBOP2-FE","Type I error",10,0.4,0.4,0.633967401697882
+"sensitivity_09","HBOP2-FE","Type I error",10,0.405,0.405,0.662768032521767
+"sensitivity_09","HBOP2-FE","Type I error",10,0.41,0.41,0.690552355905404
+"sensitivity_09","HBOP2-FE","Type I error",10,0.415,0.415,0.717202214380673
+"sensitivity_09","HBOP2-FE","Type I error",10,0.42,0.42,0.742618254302783
+"sensitivity_09","HBOP2-FE","Type I error",10,0.425,0.425,0.766720536634571
+"sensitivity_09","HBOP2-FE","Type I error",10,0.43,0.43,0.78944868455514
+"sensitivity_09","HBOP2-FE","Type I error",10,0.435,0.435,0.810761595436374
+"sensitivity_09","HBOP2-FE","Type I error",10,0.44,0.44,0.830636756413888
+"sensitivity_09","HBOP2-FE","Type I error",10,0.445,0.445,0.84906921213485
+"sensitivity_09","HBOP2-FE","Power",10,0.205,0.355,0.355667180545064
+"sensitivity_09","HBOP2-FE","Power",10,0.21,0.36,0.386080675161967
+"sensitivity_09","HBOP2-FE","Power",10,0.215,0.365,0.417066712162097
+"sensitivity_09","HBOP2-FE","Power",10,0.22,0.37,0.448436139734832
+"sensitivity_09","HBOP2-FE","Power",10,0.225,0.375,0.479995191962597
+"sensitivity_09","HBOP2-FE","Power",10,0.23,0.38,0.511549012613876
+"sensitivity_09","HBOP2-FE","Power",10,0.235,0.385,0.54290514142278
+"sensitivity_09","HBOP2-FE","Power",10,0.24,0.39,0.57387686431591
+"sensitivity_09","HBOP2-FE","Power",10,0.245,0.395,0.6042863369217
+"sensitivity_09","HBOP2-FE","Power",10,0.25,0.4,0.633967401697882
+"sensitivity_09","HBOP2-FE","Power",10,0.255,0.405,0.662768032521767
+"sensitivity_09","HBOP2-FE","Power",10,0.26,0.41,0.690552355905404
+"sensitivity_09","HBOP2-FE","Power",10,0.265,0.415,0.717202214380673
+"sensitivity_09","HBOP2-FE","Power",10,0.27,0.42,0.742618254302783
+"sensitivity_09","HBOP2-FE","Power",10,0.275,0.425,0.766720536634571
+"sensitivity_09","HBOP2-FE","Power",10,0.28,0.43,0.78944868455514
+"sensitivity_09","HBOP2-FE","Power",10,0.285,0.435,0.810761595436374
+"sensitivity_09","HBOP2-FE","Power",10,0.29,0.44,0.830636756413888
+"sensitivity_09","HBOP2-FE","Power",10,0.295,0.445,0.84906921213485
+"sensitivity_09","HBOP2-FE","Power",10,0.3,0.45,0.866070240112952
+"sensitivity_09","HBOP2-FE","Power",10,0.305,0.455,0.881665793406336
+"sensitivity_09","HBOP2-FE","Power",10,0.31,0.46,0.895894772120611
+"sensitivity_09","HBOP2-FE","Power",10,0.315,0.465,0.908807184692647
+"sensitivity_09","HBOP2-FE","Power",10,0.32,0.47,0.920462257282951
+"sensitivity_09","HBOP2-FE","Power",10,0.325,0.475,0.930926545210851
+"sensitivity_09","HBOP2-FE","Power",10,0.33,0.48,0.940272094566117
+"sensitivity_09","HBOP2-FE","Power",10,0.335,0.485,0.948574695302542
+"sensitivity_09","HBOP2-FE","Power",10,0.34,0.49,0.955912259644537
+"sensitivity_09","HBOP2-FE","Power",10,0.345,0.495,0.962363351880951
+"sensitivity_09","HBOP2-FE","Power",10,0.35,0.5,0.968005887913518
+"sensitivity_09","HBOP2-FE","Power",10,0.355,0.505,0.972916015560074
+"sensitivity_09","HBOP2-FE","Power",10,0.36,0.51,0.977167179823084
+"sensitivity_09","HBOP2-FE","Power",10,0.365,0.515,0.980829371304961
+"sensitivity_09","HBOP2-FE","Power",10,0.37,0.52,0.983968550809551
+"sensitivity_09","HBOP2-FE","Power",10,0.375,0.525,0.986646238985711
+"sensitivity_09","HBOP2-FE","Power",10,0.38,0.53,0.98891925666573
+"sensitivity_09","HBOP2-FE","Power",10,0.385,0.535,0.990839599305916
+"sensitivity_09","HBOP2-FE","Power",10,0.39,0.54,0.992454427589732
+"sensitivity_09","HBOP2-FE","Power",10,0.395,0.545,0.993806155717966
+"sensitivity_09","HBOP2-FE","Power",10,0.4,0.55,0.994932619077827
+"sensitivity_09","HBOP2-FE","Power",10,0.405,0.555,0.995867303733645
+"sensitivity_09","HBOP2-FE","Power",10,0.41,0.56,0.996639621391595
+"sensitivity_09","HBOP2-FE","Power",10,0.415,0.565,0.997275215036688
+"sensitivity_09","HBOP2-FE","Power",10,0.42,0.57,0.997796282206072
+"sensitivity_09","HBOP2-FE","Power",10,0.425,0.575,0.998221904743774
+"sensitivity_09","HBOP2-FE","Power",10,0.43,0.58,0.998568375787057
+"sensitivity_09","HBOP2-FE","Power",10,0.435,0.585,0.99884951658811
+"sensitivity_09","HBOP2-FE","Power",10,0.44,0.59,0.999076977517231
+"sensitivity_09","HBOP2-FE","Power",10,0.445,0.595,0.999260519181304
+"sensitivity_09","HBOP2-FE","Power",10,0.45,0.6,0.999408270995384
+"sensitivity_10","HBOP2-FE","Type I error",20,0.2,0.2,0.000773004429479073
+"sensitivity_10","HBOP2-FE","Type I error",20,0.205,0.205,0.00109982037139153
+"sensitivity_10","HBOP2-FE","Type I error",20,0.21,0.21,0.00154236126597203
+"sensitivity_10","HBOP2-FE","Type I error",20,0.215,0.215,0.00213324016581736
+"sensitivity_10","HBOP2-FE","Type I error",20,0.22,0.22,0.00291159627591378
+"sensitivity_10","HBOP2-FE","Type I error",20,0.225,0.225,0.00392368115575674
+"sensitivity_10","HBOP2-FE","Type I error",20,0.23,0.23,0.00522332244896592
+"sensitivity_10","HBOP2-FE","Type I error",20,0.235,0.235,0.00687221989488025
+"sensitivity_10","HBOP2-FE","Type I error",20,0.24,0.24,0.00894002874205701
+"sensitivity_10","HBOP2-FE","Type I error",20,0.245,0.245,0.0115041886492258
+"sensitivity_10","HBOP2-FE","Type I error",20,0.25,0.25,0.0146494618833215
+"sensitivity_10","HBOP2-FE","Type I error",20,0.255,0.255,0.0184671530958599
+"sensitivity_10","HBOP2-FE","Type I error",20,0.26,0.26,0.0230539939837089
+"sensitivity_10","HBOP2-FE","Type I error",20,0.265,0.265,0.0285106893389829
+"sensitivity_10","HBOP2-FE","Type I error",20,0.27,0.27,0.0349401358137606
+"sensitivity_10","HBOP2-FE","Type I error",20,0.275,0.275,0.0424453404707779
+"sensitivity_10","HBOP2-FE","Type I error",20,0.28,0.28,0.0511270820551595
+"sensitivity_10","HBOP2-FE","Type I error",20,0.285,0.285,0.0610813730379758
+"sensitivity_10","HBOP2-FE","Type I error",20,0.29,0.29,0.0723967939764703
+"sensitivity_10","HBOP2-FE","Type I error",20,0.295,0.295,0.0851517827838675
+"sensitivity_10","HBOP2-FE","Type I error",20,0.3,0.3,0.0994119693830435
+"sensitivity_10","HBOP2-FE","Type I error",20,0.305,0.305,0.115227650364414
+"sensitivity_10","HBOP2-FE","Type I error",20,0.31,0.31,0.13263149830217
+"sensitivity_10","HBOP2-FE","Type I error",20,0.315,0.315,0.151636596146308
+"sensitivity_10","HBOP2-FE","Type I error",20,0.32,0.32,0.172234878674725
+"sensitivity_10","HBOP2-FE","Type I error",20,0.325,0.325,0.194396050664728
+"sensitivity_10","HBOP2-FE","Type I error",20,0.33,0.33,0.21806703574556
+"sensitivity_10","HBOP2-FE","Type I error",20,0.335,0.335,0.243171991527009
+"sensitivity_10","HBOP2-FE","Type I error",20,0.34,0.34,0.269612906411678
+"sensitivity_10","HBOP2-FE","Type I error",20,0.345,0.345,0.297270772432856
+"sensitivity_10","HBOP2-FE","Type I error",20,0.35,0.35,0.326007307499651
+"sensitivity_10","HBOP2-FE","Type I error",20,0.355,0.355,0.355667180545064
+"sensitivity_10","HBOP2-FE","Type I error",20,0.36,0.36,0.386080675161967
+"sensitivity_10","HBOP2-FE","Type I error",20,0.365,0.365,0.417066712162097
+"sensitivity_10","HBOP2-FE","Type I error",20,0.37,0.37,0.448436139734832
+"sensitivity_10","HBOP2-FE","Type I error",20,0.375,0.375,0.479995191962597
+"sensitivity_10","HBOP2-FE","Type I error",20,0.38,0.38,0.511549012613876
+"sensitivity_10","HBOP2-FE","Type I error",20,0.385,0.385,0.54290514142278
+"sensitivity_10","HBOP2-FE","Type I error",20,0.39,0.39,0.57387686431591
+"sensitivity_10","HBOP2-FE","Type I error",20,0.395,0.395,0.6042863369217
+"sensitivity_10","HBOP2-FE","Type I error",20,0.4,0.4,0.633967401697882
+"sensitivity_10","HBOP2-FE","Type I error",20,0.405,0.405,0.662768032521767
+"sensitivity_10","HBOP2-FE","Type I error",20,0.41,0.41,0.690552355905404
+"sensitivity_10","HBOP2-FE","Type I error",20,0.415,0.415,0.717202214380673
+"sensitivity_10","HBOP2-FE","Type I error",20,0.42,0.42,0.742618254302783
+"sensitivity_10","HBOP2-FE","Type I error",20,0.425,0.425,0.766720536634571
+"sensitivity_10","HBOP2-FE","Type I error",20,0.43,0.43,0.78944868455514
+"sensitivity_10","HBOP2-FE","Type I error",20,0.435,0.435,0.810761595436374
+"sensitivity_10","HBOP2-FE","Type I error",20,0.44,0.44,0.830636756413888
+"sensitivity_10","HBOP2-FE","Type I error",20,0.445,0.445,0.84906921213485
+"sensitivity_10","HBOP2-FE","Power",20,0.205,0.355,0.355667180545064
+"sensitivity_10","HBOP2-FE","Power",20,0.21,0.36,0.386080675161967
+"sensitivity_10","HBOP2-FE","Power",20,0.215,0.365,0.417066712162097
+"sensitivity_10","HBOP2-FE","Power",20,0.22,0.37,0.448436139734832
+"sensitivity_10","HBOP2-FE","Power",20,0.225,0.375,0.479995191962597
+"sensitivity_10","HBOP2-FE","Power",20,0.23,0.38,0.511549012613876
+"sensitivity_10","HBOP2-FE","Power",20,0.235,0.385,0.54290514142278
+"sensitivity_10","HBOP2-FE","Power",20,0.24,0.39,0.57387686431591
+"sensitivity_10","HBOP2-FE","Power",20,0.245,0.395,0.6042863369217
+"sensitivity_10","HBOP2-FE","Power",20,0.25,0.4,0.633967401697882
+"sensitivity_10","HBOP2-FE","Power",20,0.255,0.405,0.662768032521767
+"sensitivity_10","HBOP2-FE","Power",20,0.26,0.41,0.690552355905404
+"sensitivity_10","HBOP2-FE","Power",20,0.265,0.415,0.717202214380673
+"sensitivity_10","HBOP2-FE","Power",20,0.27,0.42,0.742618254302783
+"sensitivity_10","HBOP2-FE","Power",20,0.275,0.425,0.766720536634571
+"sensitivity_10","HBOP2-FE","Power",20,0.28,0.43,0.78944868455514
+"sensitivity_10","HBOP2-FE","Power",20,0.285,0.435,0.810761595436374
+"sensitivity_10","HBOP2-FE","Power",20,0.29,0.44,0.830636756413888
+"sensitivity_10","HBOP2-FE","Power",20,0.295,0.445,0.84906921213485
+"sensitivity_10","HBOP2-FE","Power",20,0.3,0.45,0.866070240112952
+"sensitivity_10","HBOP2-FE","Power",20,0.305,0.455,0.881665793406336
+"sensitivity_10","HBOP2-FE","Power",20,0.31,0.46,0.895894772120611
+"sensitivity_10","HBOP2-FE","Power",20,0.315,0.465,0.908807184692647
+"sensitivity_10","HBOP2-FE","Power",20,0.32,0.47,0.920462257282951
+"sensitivity_10","HBOP2-FE","Power",20,0.325,0.475,0.930926545210851
+"sensitivity_10","HBOP2-FE","Power",20,0.33,0.48,0.940272094566117
+"sensitivity_10","HBOP2-FE","Power",20,0.335,0.485,0.948574695302542
+"sensitivity_10","HBOP2-FE","Power",20,0.34,0.49,0.955912259644537
+"sensitivity_10","HBOP2-FE","Power",20,0.345,0.495,0.962363351880951
+"sensitivity_10","HBOP2-FE","Power",20,0.35,0.5,0.968005887913518
+"sensitivity_10","HBOP2-FE","Power",20,0.355,0.505,0.972916015560074
+"sensitivity_10","HBOP2-FE","Power",20,0.36,0.51,0.977167179823084
+"sensitivity_10","HBOP2-FE","Power",20,0.365,0.515,0.980829371304961
+"sensitivity_10","HBOP2-FE","Power",20,0.37,0.52,0.983968550809551
+"sensitivity_10","HBOP2-FE","Power",20,0.375,0.525,0.986646238985711
+"sensitivity_10","HBOP2-FE","Power",20,0.38,0.53,0.98891925666573
+"sensitivity_10","HBOP2-FE","Power",20,0.385,0.535,0.990839599305916
+"sensitivity_10","HBOP2-FE","Power",20,0.39,0.54,0.992454427589732
+"sensitivity_10","HBOP2-FE","Power",20,0.395,0.545,0.993806155717966
+"sensitivity_10","HBOP2-FE","Power",20,0.4,0.55,0.994932619077827
+"sensitivity_10","HBOP2-FE","Power",20,0.405,0.555,0.995867303733645
+"sensitivity_10","HBOP2-FE","Power",20,0.41,0.56,0.996639621391595
+"sensitivity_10","HBOP2-FE","Power",20,0.415,0.565,0.997275215036688
+"sensitivity_10","HBOP2-FE","Power",20,0.42,0.57,0.997796282206072
+"sensitivity_10","HBOP2-FE","Power",20,0.425,0.575,0.998221904743774
+"sensitivity_10","HBOP2-FE","Power",20,0.43,0.58,0.998568375787057
+"sensitivity_10","HBOP2-FE","Power",20,0.435,0.585,0.99884951658811
+"sensitivity_10","HBOP2-FE","Power",20,0.44,0.59,0.999076977517231
+"sensitivity_10","HBOP2-FE","Power",20,0.445,0.595,0.999260519181304
+"sensitivity_10","HBOP2-FE","Power",20,0.45,0.6,0.999408270995384
+"sensitivity_12","HBOP2-FE","Type I error",50,0.2,0.2,0.000823205064353468
+"sensitivity_12","HBOP2-FE","Type I error",50,0.205,0.205,0.00115658314342635
+"sensitivity_12","HBOP2-FE","Type I error",50,0.21,0.21,0.00160440391439224
+"sensitivity_12","HBOP2-FE","Type I error",50,0.215,0.215,0.00219819710594321
+"sensitivity_12","HBOP2-FE","Type I error",50,0.22,0.22,0.00297569290611398
+"sensitivity_12","HBOP2-FE","Type I error",50,0.225,0.225,0.00398136846553251
+"sensitivity_12","HBOP2-FE","Type I error",50,0.23,0.23,0.00526687894812233
+"sensitivity_12","HBOP2-FE","Type I error",50,0.235,0.235,0.0068913311241015
+"sensitivity_12","HBOP2-FE","Type I error",50,0.24,0.24,0.00892135788314749
+"sensitivity_12","HBOP2-FE","Type I error",50,0.245,0.245,0.0114309548268995
+"sensitivity_12","HBOP2-FE","Type I error",50,0.25,0.25,0.0145010454226586
+"sensitivity_12","HBOP2-FE","Type I error",50,0.255,0.255,0.0182187490521512
+"sensitivity_12","HBOP2-FE","Type I error",50,0.26,0.26,0.0226763364902812
+"sensitivity_12","HBOP2-FE","Type I error",50,0.265,0.265,0.027969869549381
+"sensitivity_12","HBOP2-FE","Type I error",50,0.27,0.27,0.0341975353173904
+"sensitivity_12","HBOP2-FE","Type I error",50,0.275,0.275,0.0414576999626431
+"sensitivity_12","HBOP2-FE","Type I error",50,0.28,0.28,0.0498467217336383
+"sensitivity_12","HBOP2-FE","Type I error",50,0.285,0.285,0.059456576753915
+"sensitivity_12","HBOP2-FE","Type I error",50,0.29,0.29,0.0703723636982908
+"sensitivity_12","HBOP2-FE","Type I error",50,0.295,0.295,0.082669763680449
+"sensitivity_12","HBOP2-FE","Type I error",50,0.3,0.3,0.0964125390209783
+"sensitivity_12","HBOP2-FE","Type I error",50,0.305,0.305,0.111650158476194
+"sensitivity_12","HBOP2-FE","Type I error",50,0.31,0.31,0.128415636643169
+"sensitivity_12","HBOP2-FE","Type I error",50,0.315,0.315,0.1467236714671
+"sensitivity_12","HBOP2-FE","Type I error",50,0.32,0.32,0.166569156127394
+"sensitivity_12","HBOP2-FE","Type I error",50,0.325,0.325,0.187926130343788
+"sensitivity_12","HBOP2-FE","Type I error",50,0.33,0.33,0.210747221794586
+"sensitivity_12","HBOP2-FE","Type I error",50,0.335,0.335,0.234963611516765
+"sensitivity_12","HBOP2-FE","Type I error",50,0.34,0.34,0.260485538635391
+"sensitivity_12","HBOP2-FE","Type I error",50,0.345,0.345,0.287203340408574
+"sensitivity_12","HBOP2-FE","Type I error",50,0.35,0.35,0.314989004273412
+"sensitivity_12","HBOP2-FE","Type I error",50,0.355,0.355,0.343698190225401
+"sensitivity_12","HBOP2-FE","Type I error",50,0.36,0.36,0.373172665285252
+"sensitivity_12","HBOP2-FE","Type I error",50,0.365,0.365,0.403243077725569
+"sensitivity_12","HBOP2-FE","Type I error",50,0.37,0.37,0.433731987727594
+"sensitivity_12","HBOP2-FE","Type I error",50,0.375,0.375,0.464457063630746
+"sensitivity_12","HBOP2-FE","Type I error",50,0.38,0.38,0.495234349157335
+"sensitivity_12","HBOP2-FE","Type I error",50,0.385,0.385,0.525881506986605
+"sensitivity_12","HBOP2-FE","Type I error",50,0.39,0.39,0.556220947678557
+"sensitivity_12","HBOP2-FE","Type I error",50,0.395,0.395,0.586082759905772
+"sensitivity_12","HBOP2-FE","Type I error",50,0.4,0.4,0.615307367794898
+"sensitivity_12","HBOP2-FE","Type I error",50,0.405,0.405,0.643747853351504
+"sensitivity_12","HBOP2-FE","Type I error",50,0.41,0.41,0.671271895808682
+"sensitivity_12","HBOP2-FE","Type I error",50,0.415,0.415,0.697763294626801
+"sensitivity_12","HBOP2-FE","Type I error",50,0.42,0.42,0.723123058100945
+"sensitivity_12","HBOP2-FE","Type I error",50,0.425,0.425,0.747270054455803
+"sensitivity_12","HBOP2-FE","Type I error",50,0.43,0.43,0.770141236336534
+"sensitivity_12","HBOP2-FE","Type I error",50,0.435,0.435,0.791691462234204
+"sensitivity_12","HBOP2-FE","Type I error",50,0.44,0.44,0.811892949213347
+"sensitivity_12","HBOP2-FE","Type I error",50,0.445,0.445,0.83073440004754
+"sensitivity_12","HBOP2-FE","Power",50,0.205,0.355,0.343698190225401
+"sensitivity_12","HBOP2-FE","Power",50,0.21,0.36,0.373172665285252
+"sensitivity_12","HBOP2-FE","Power",50,0.215,0.365,0.403243077725569
+"sensitivity_12","HBOP2-FE","Power",50,0.22,0.37,0.433731987727594
+"sensitivity_12","HBOP2-FE","Power",50,0.225,0.375,0.464457063630746
+"sensitivity_12","HBOP2-FE","Power",50,0.23,0.38,0.495234349157335
+"sensitivity_12","HBOP2-FE","Power",50,0.235,0.385,0.525881506986605
+"sensitivity_12","HBOP2-FE","Power",50,0.24,0.39,0.556220947678557
+"sensitivity_12","HBOP2-FE","Power",50,0.245,0.395,0.586082759905772
+"sensitivity_12","HBOP2-FE","Power",50,0.25,0.4,0.615307367794898
+"sensitivity_12","HBOP2-FE","Power",50,0.255,0.405,0.643747853351504
+"sensitivity_12","HBOP2-FE","Power",50,0.26,0.41,0.671271895808682
+"sensitivity_12","HBOP2-FE","Power",50,0.265,0.415,0.697763294626801
+"sensitivity_12","HBOP2-FE","Power",50,0.27,0.42,0.723123058100945
+"sensitivity_12","HBOP2-FE","Power",50,0.275,0.425,0.747270054455803
+"sensitivity_12","HBOP2-FE","Power",50,0.28,0.43,0.770141236336534
+"sensitivity_12","HBOP2-FE","Power",50,0.285,0.435,0.791691462234204
+"sensitivity_12","HBOP2-FE","Power",50,0.29,0.44,0.811892949213347
+"sensitivity_12","HBOP2-FE","Power",50,0.295,0.445,0.83073440004754
+"sensitivity_12","HBOP2-FE","Power",50,0.3,0.45,0.848219854344424
+"sensitivity_12","HBOP2-FE","Power",50,0.305,0.455,0.864367317396808
+"sensitivity_12","HBOP2-FE","Power",50,0.31,0.46,0.879207222380837
+"sensitivity_12","HBOP2-FE","Power",50,0.315,0.465,0.892780781279237
+"sensitivity_12","HBOP2-FE","Power",50,0.32,0.47,0.905138277759033
+"sensitivity_12","HBOP2-FE","Power",50,0.325,0.475,0.916337351459587
+"sensitivity_12","HBOP2-FE","Power",50,0.33,0.48,0.92644131806948
+"sensitivity_12","HBOP2-FE","Power",50,0.335,0.485,0.935517563530593
+"sensitivity_12","HBOP2-FE","Power",50,0.34,0.49,0.943636044048509
+"sensitivity_12","HBOP2-FE","Power",50,0.345,0.495,0.950867916639525
+"sensitivity_12","HBOP2-FE","Power",50,0.35,0.5,0.957284318007864
+"sensitivity_12","HBOP2-FE","Power",50,0.355,0.505,0.96295530288616
+"sensitivity_12","HBOP2-FE","Power",50,0.36,0.51,0.96794894680615
+"sensitivity_12","HBOP2-FE","Power",50,0.365,0.515,0.972330612763548
+"sensitivity_12","HBOP2-FE","Power",50,0.37,0.52,0.976162376519456
+"sensitivity_12","HBOP2-FE","Power",50,0.375,0.525,0.979502601409341
+"sensitivity_12","HBOP2-FE","Power",50,0.38,0.53,0.982405650533148
+"sensitivity_12","HBOP2-FE","Power",50,0.385,0.535,0.984921722060262
+"sensitivity_12","HBOP2-FE","Power",50,0.39,0.54,0.987096792050974
+"sensitivity_12","HBOP2-FE","Power",50,0.395,0.545,0.988972648596314
+"sensitivity_12","HBOP2-FE","Power",50,0.4,0.55,0.990587001116224
+"sensitivity_12","HBOP2-FE","Power",50,0.405,0.555,0.991973649226351
+"sensitivity_12","HBOP2-FE","Power",50,0.41,0.56,0.993162696575906
+"sensitivity_12","HBOP2-FE","Power",50,0.415,0.565,0.99418079636362
+"sensitivity_12","HBOP2-FE","Power",50,0.42,0.57,0.995051416752184
+"sensitivity_12","HBOP2-FE","Power",50,0.425,0.575,0.995795116029657
+"sensitivity_12","HBOP2-FE","Power",50,0.43,0.58,0.996429819027142
+"sensitivity_12","HBOP2-FE","Power",50,0.435,0.585,0.996971087927146
+"sensitivity_12","HBOP2-FE","Power",50,0.44,0.59,0.997432382132411
+"sensitivity_12","HBOP2-FE","Power",50,0.445,0.595,0.997825303270502
+"sensitivity_12","HBOP2-FE","Power",50,0.45,0.6,0.998159822658199

@@ -1,0 +1,7 @@
+"design","enrolled","futility","efficacy","cutoff_f","cutoff_e"
+"case_hb_optimized",20,3,10,0.26,0.947256973156177
+"case_hb_optimized",40,11,17,0.52,0.870131434316652
+"case_hb_optimized",60,21,22,0.78,0.78
+"case_fixed",20,4,10,0.338557362790284,0.958288324890523
+"case_fixed",40,11,16,0.631770378022062,0.932239183872589
+"case_fixed",60,21,22,0.91,0.91

@@ -1,0 +1,236 @@
+"design","check","error","tolerance","passed"
+"primary_hb","path enumeration at 0",0,1e-08,TRUE
+"primary_hb","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"primary_hb","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"primary_hb","path enumeration at 1",0,1e-08,TRUE
+"primary_hb","reverse posterior integral at look 1",1.13775655563586e-12,1e-08,TRUE
+"primary_hb","reverse posterior integral at look 2",1.27897692436818e-13,1e-08,TRUE
+"primary_hb","reverse posterior integral at look 3",2.21120856627261e-13,1e-08,TRUE
+"primary_hb","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"primary_hb","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"primary_hb","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"primary_fixed","path enumeration at 0",0,1e-08,TRUE
+"primary_fixed","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"primary_fixed","path enumeration at 0.45",9.09494701772928e-13,1e-08,TRUE
+"primary_fixed","path enumeration at 1",0,1e-08,TRUE
+"primary_fixed","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"primary_fixed","grid row 6500 versus independent paths",5.20417042793042e-18,1e-08,TRUE
+"primary_fixed","grid row 13000 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"sensitivity_01","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_01","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_01","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_01","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_01","reverse posterior integral at look 1",9.84767822842514e-14,1e-08,TRUE
+"sensitivity_01","reverse posterior integral at look 2",5.72986103009043e-13,1e-08,TRUE
+"sensitivity_01","reverse posterior integral at look 3",5.30686605770825e-14,1e-08,TRUE
+"sensitivity_01","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"sensitivity_01","grid row 6500 versus independent paths",2.06795153138257e-25,1e-08,TRUE
+"sensitivity_01","grid row 13000 versus independent paths",0,1e-08,TRUE
+"sensitivity_02","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_02","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_02","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_02","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_02","reverse posterior integral at look 1",2.20701235065235e-12,1e-08,TRUE
+"sensitivity_02","reverse posterior integral at look 2",4.26036983469658e-12,1e-08,TRUE
+"sensitivity_02","reverse posterior integral at look 3",4.6680107557151e-09,1e-08,TRUE
+"sensitivity_02","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_02","grid row 6500 versus independent paths",5.42101086242752e-20,1e-08,TRUE
+"sensitivity_02","grid row 13000 versus independent paths",5.42101086242752e-20,1e-08,TRUE
+"sensitivity_03","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_03","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_03","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_03","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_03","reverse posterior integral at look 1",1.04605213380182e-12,1e-08,TRUE
+"sensitivity_03","reverse posterior integral at look 2",8.10396194594887e-12,1e-08,TRUE
+"sensitivity_03","reverse posterior integral at look 3",4.98667773740635e-12,1e-08,TRUE
+"sensitivity_03","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_03","grid row 6500 versus independent paths",8.67361737988404e-19,1e-08,TRUE
+"sensitivity_03","grid row 13000 versus independent paths",2.60208521396521e-18,1e-08,TRUE
+"sensitivity_04","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_04","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_04","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_04","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_04","reverse posterior integral at look 1",4.31943369960663e-12,1e-08,TRUE
+"sensitivity_04","reverse posterior integral at look 2",5.08704189883247e-13,1e-08,TRUE
+"sensitivity_04","reverse posterior integral at look 3",1.38714171883149e-13,1e-08,TRUE
+"sensitivity_04","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_04","grid row 6500 versus independent paths",0,1e-08,TRUE
+"sensitivity_04","grid row 13000 versus independent paths",1.04083408558608e-17,1e-08,TRUE
+"sensitivity_05","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_05","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_05","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_05","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_05","reverse posterior integral at look 1",9.71445146547012e-14,1e-08,TRUE
+"sensitivity_05","reverse posterior integral at look 2",7.29638571783653e-13,1e-08,TRUE
+"sensitivity_05","reverse posterior integral at look 3",1.12510001315513e-12,1e-08,TRUE
+"sensitivity_05","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_05","grid row 6500 versus independent paths",6.7762635780344e-21,1e-08,TRUE
+"sensitivity_05","grid row 13000 versus independent paths",0,1e-08,TRUE
+"sensitivity_06","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_06","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_06","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_06","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_06","reverse posterior integral at look 1",1.04605213380182e-12,1e-08,TRUE
+"sensitivity_06","reverse posterior integral at look 2",8.10396194594887e-12,1e-08,TRUE
+"sensitivity_06","reverse posterior integral at look 3",4.98667773740635e-12,1e-08,TRUE
+"sensitivity_06","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_06","grid row 6500 versus independent paths",8.67361737988404e-19,1e-08,TRUE
+"sensitivity_06","grid row 13000 versus independent paths",2.60208521396521e-18,1e-08,TRUE
+"sensitivity_07","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_07","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_07","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_07","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_07","reverse posterior integral at look 1",4.40536496171262e-13,1e-08,TRUE
+"sensitivity_07","reverse posterior integral at look 2",2.85715895387284e-12,1e-08,TRUE
+"sensitivity_07","reverse posterior integral at look 3",2.59325894091944e-12,1e-08,TRUE
+"sensitivity_07","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_07","grid row 6500 versus independent paths",3.46944695195361e-18,1e-08,TRUE
+"sensitivity_07","grid row 13000 versus independent paths",6.93889390390723e-18,1e-08,TRUE
+"sensitivity_08","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_08","path enumeration at 0.3",1.36424205265939e-12,1e-08,TRUE
+"sensitivity_08","path enumeration at 0.45",5.0022208597511e-12,1e-08,TRUE
+"sensitivity_08","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_08","reverse posterior integral at look 1",5.81856718362417e-09,1e-08,TRUE
+"sensitivity_08","reverse posterior integral at look 2",2.31943518143557e-13,1e-08,TRUE
+"sensitivity_08","reverse posterior integral at look 3",5.92143707745604e-13,1e-08,TRUE
+"sensitivity_08","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"sensitivity_08","grid row 6500 versus independent paths",1.38777878078145e-17,1e-08,TRUE
+"sensitivity_08","grid row 13000 versus independent paths",1.38777878078145e-17,1e-08,TRUE
+"sensitivity_09","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_09","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_09","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_09","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_09","reverse posterior integral at look 1",2.20701235065235e-12,1e-08,TRUE
+"sensitivity_09","reverse posterior integral at look 2",4.26036983469658e-12,1e-08,TRUE
+"sensitivity_09","reverse posterior integral at look 3",4.6680107557151e-09,1e-08,TRUE
+"sensitivity_09","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_09","grid row 6500 versus independent paths",5.42101086242752e-20,1e-08,TRUE
+"sensitivity_09","grid row 13000 versus independent paths",5.42101086242752e-20,1e-08,TRUE
+"sensitivity_10","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_10","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_10","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_10","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_10","reverse posterior integral at look 1",4.46409575971529e-12,1e-08,TRUE
+"sensitivity_10","reverse posterior integral at look 2",2.33368879776208e-12,1e-08,TRUE
+"sensitivity_10","reverse posterior integral at look 3",1.1985277001544e-13,1e-08,TRUE
+"sensitivity_10","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_10","grid row 6500 versus independent paths",1.6940658945086e-21,1e-08,TRUE
+"sensitivity_10","grid row 13000 versus independent paths",6.93889390390723e-18,1e-08,TRUE
+"sensitivity_11","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_11","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"sensitivity_11","path enumeration at 0.45",6.82121026329696e-12,1e-08,TRUE
+"sensitivity_11","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_11","reverse posterior integral at look 1",1.13775655563586e-12,1e-08,TRUE
+"sensitivity_11","reverse posterior integral at look 2",1.27897692436818e-13,1e-08,TRUE
+"sensitivity_11","reverse posterior integral at look 3",2.21120856627261e-13,1e-08,TRUE
+"sensitivity_11","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"sensitivity_11","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"sensitivity_11","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"sensitivity_12","path enumeration at 0",0,1e-08,TRUE
+"sensitivity_12","path enumeration at 0.3",1.36424205265939e-12,1e-08,TRUE
+"sensitivity_12","path enumeration at 0.45",5.0022208597511e-12,1e-08,TRUE
+"sensitivity_12","path enumeration at 1",0,1e-08,TRUE
+"sensitivity_12","reverse posterior integral at look 1",1.60891133749175e-09,1e-08,TRUE
+"sensitivity_12","reverse posterior integral at look 2",7.69418098569945e-13,1e-08,TRUE
+"sensitivity_12","reverse posterior integral at look 3",7.61805981159024e-13,1e-08,TRUE
+"sensitivity_12","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"sensitivity_12","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"sensitivity_12","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"case_hb_n30","path enumeration at 0",0,1e-08,TRUE
+"case_hb_n30","path enumeration at 0.273155416",2.27373675443232e-13,1e-08,TRUE
+"case_hb_n30","path enumeration at 0.473155416",6.82121026329696e-13,1e-08,TRUE
+"case_hb_n30","path enumeration at 1",0,1e-08,TRUE
+"case_hb_n30","reverse posterior integral at look 1",5.43343148251552e-13,1e-08,TRUE
+"case_hb_n30","reverse posterior integral at look 2",6.25536611398303e-09,1e-08,TRUE
+"case_hb_n30","reverse posterior integral at look 3",5.89239768089556e-12,1e-08,TRUE
+"case_hb_n30","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"case_hb_n30","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"case_hb_n30","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"case_fixed_n30","path enumeration at 0",0,1e-08,TRUE
+"case_fixed_n30","path enumeration at 0.273155416",2.27373675443232e-13,1e-08,TRUE
+"case_fixed_n30","path enumeration at 0.473155416",6.82121026329696e-13,1e-08,TRUE
+"case_fixed_n30","path enumeration at 1",0,1e-08,TRUE
+"case_fixed_n30","grid row 1 versus independent paths",0,1e-08,TRUE
+"case_fixed_n30","grid row 6500 versus independent paths",1.66533453693773e-16,1e-08,TRUE
+"case_fixed_n30","grid row 13000 versus independent paths",5.20417042793042e-18,1e-08,TRUE
+"case_hb_n45","path enumeration at 0",0,1e-08,TRUE
+"case_hb_n45","path enumeration at 0.273155416",3.18323145620525e-12,1e-08,TRUE
+"case_hb_n45","path enumeration at 0.473155416",4.54747350886464e-13,1e-08,TRUE
+"case_hb_n45","path enumeration at 1",0,1e-08,TRUE
+"case_hb_n45","reverse posterior integral at look 1",1.07769782681233e-12,1e-08,TRUE
+"case_hb_n45","reverse posterior integral at look 2",5.89239768089556e-12,1e-08,TRUE
+"case_hb_n45","reverse posterior integral at look 3",1.38222766565832e-13,1e-08,TRUE
+"case_hb_n45","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"case_hb_n45","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"case_hb_n45","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"case_fixed_n45","path enumeration at 0",0,1e-08,TRUE
+"case_fixed_n45","path enumeration at 0.273155416",3.75166564481333e-12,1e-08,TRUE
+"case_fixed_n45","path enumeration at 0.473155416",2.27373675443232e-13,1e-08,TRUE
+"case_fixed_n45","path enumeration at 1",0,1e-08,TRUE
+"case_fixed_n45","grid row 1 versus independent paths",0,1e-08,TRUE
+"case_fixed_n45","grid row 6500 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"case_fixed_n45","grid row 13000 versus independent paths",4.44089209850063e-16,1e-08,TRUE
+"case_hb_optimized","path enumeration at 0",0,1e-08,TRUE
+"case_hb_optimized","path enumeration at 0.273155416",2.72848410531878e-12,1e-08,TRUE
+"case_hb_optimized","path enumeration at 0.473155416",1.4210854715202e-14,1e-08,TRUE
+"case_hb_optimized","path enumeration at 1",0,1e-08,TRUE
+"case_hb_optimized","reverse posterior integral at look 1",6.25536611398303e-09,1e-08,TRUE
+"case_hb_optimized","reverse posterior integral at look 2",1.13353770814228e-13,1e-08,TRUE
+"case_hb_optimized","reverse posterior integral at look 3",1.00697228333502e-13,1e-08,TRUE
+"case_hb_optimized","grid row 1 versus independent paths",0,1e-08,TRUE
+"case_hb_optimized","grid row 6500 versus independent paths",5.55111512312578e-17,1e-08,TRUE
+"case_hb_optimized","grid row 13000 versus independent paths",1.38777878078145e-16,1e-08,TRUE
+"case_fixed","path enumeration at 0",0,1e-08,TRUE
+"case_fixed","path enumeration at 0.273155416",9.09494701772928e-13,1e-08,TRUE
+"case_fixed","path enumeration at 0.473155416",6.82121026329696e-13,1e-08,TRUE
+"case_fixed","path enumeration at 1",0,1e-08,TRUE
+"case_fixed","grid row 1 versus independent paths",0,1e-08,TRUE
+"case_fixed","grid row 6500 versus independent paths",3.46944695195361e-18,1e-08,TRUE
+"case_fixed","grid row 13000 versus independent paths",1.04083408558608e-17,1e-08,TRUE
+"case_cap10","path enumeration at 0",0,1e-08,TRUE
+"case_cap10","path enumeration at 0.273155416",1.81898940354586e-12,1e-08,TRUE
+"case_cap10","path enumeration at 0.473155416",1.4210854715202e-14,1e-08,TRUE
+"case_cap10","path enumeration at 1",0,1e-08,TRUE
+"case_cap10","reverse posterior integral at look 1",1.29085631073167e-12,1e-08,TRUE
+"case_cap10","reverse posterior integral at look 2",1.31072930287246e-12,1e-08,TRUE
+"case_cap10","reverse posterior integral at look 3",2.00653638149362e-09,1e-08,TRUE
+"case_cap10","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"case_cap10","grid row 6500 versus independent paths",4.33680868994202e-19,1e-08,TRUE
+"case_cap10","grid row 13000 versus independent paths",1.65436122510606e-24,1e-08,TRUE
+"case_cap50","path enumeration at 0",0,1e-08,TRUE
+"case_cap50","path enumeration at 0.273155416",9.09494701772928e-13,1e-08,TRUE
+"case_cap50","path enumeration at 0.473155416",6.82121026329696e-13,1e-08,TRUE
+"case_cap50","path enumeration at 1",0,1e-08,TRUE
+"case_cap50","reverse posterior integral at look 1",4.8021064902315e-10,1e-08,TRUE
+"case_cap50","reverse posterior integral at look 2",4.67292871064728e-13,1e-08,TRUE
+"case_cap50","reverse posterior integral at look 3",1.32910482366585e-12,1e-08,TRUE
+"case_cap50","grid row 1 versus independent paths",0,1e-08,TRUE
+"case_cap50","grid row 6500 versus independent paths",1.66533453693773e-16,1e-08,TRUE
+"case_cap50","grid row 13000 versus independent paths",2.77555756156289e-16,1e-08,TRUE
+"case_discounted","path enumeration at 0",0,1e-08,TRUE
+"case_discounted","path enumeration at 0.273155416",1.81898940354586e-12,1e-08,TRUE
+"case_discounted","path enumeration at 0.473155416",1.4210854715202e-14,1e-08,TRUE
+"case_discounted","path enumeration at 1",0,1e-08,TRUE
+"case_discounted","reverse posterior integral at look 1",1.02862163231521e-12,1e-08,TRUE
+"case_discounted","reverse posterior integral at look 2",7.42646166784766e-10,1e-08,TRUE
+"case_discounted","reverse posterior integral at look 3",1.27065025168349e-12,1e-08,TRUE
+"case_discounted","grid row 1 versus independent paths",1.11022302462516e-16,1e-08,TRUE
+"case_discounted","grid row 6500 versus independent paths",2.11758236813575e-22,1e-08,TRUE
+"case_discounted","grid row 13000 versus independent paths",2.08166817117217e-17,1e-08,TRUE
+"primary_hb_common","path enumeration at 0",0,1e-08,TRUE
+"primary_hb_common","path enumeration at 0.3",3.18323145620525e-12,1e-08,TRUE
+"primary_hb_common","path enumeration at 0.45",3.63797880709171e-12,1e-08,TRUE
+"primary_hb_common","path enumeration at 1",0,1e-08,TRUE
+"primary_hb_common","reverse posterior integral at look 1",1.13775655563586e-12,1e-08,TRUE
+"primary_hb_common","reverse posterior integral at look 2",8.94839757847876e-14,1e-08,TRUE
+"primary_hb_common","reverse posterior integral at look 3",2.21120856627261e-13,1e-08,TRUE
+"primary_hb_common","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"primary_hb_common","grid row 6500 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"primary_hb_common","grid row 13000 versus independent paths",2.77555756156289e-17,1e-08,TRUE
+"primary_fixed_common","path enumeration at 0",0,1e-08,TRUE
+"primary_fixed_common","path enumeration at 0.3",1.59161572810262e-12,1e-08,TRUE
+"primary_fixed_common","path enumeration at 0.45",9.09494701772928e-13,1e-08,TRUE
+"primary_fixed_common","path enumeration at 1",0,1e-08,TRUE
+"primary_fixed_common","grid row 1 versus independent paths",2.22044604925031e-16,1e-08,TRUE
+"primary_fixed_common","grid row 6500 versus independent paths",5.20417042793042e-18,1e-08,TRUE
+"primary_fixed_common","grid row 13000 versus independent paths",1.11022302462516e-16,1e-08,TRUE
